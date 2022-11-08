@@ -124,20 +124,6 @@ By default, `storage-type` is set to None and you can ignore this entire section
 
 The remaining options of this section are only relevant if you are using MySQL and knowledge of these options are assumed if you choose to use this option.
 
-# PlaceholderAPI Options
-
-The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
-
-You may find **leaderboard placeholders** below.  
-- `%survtop_top_name_{position}%`: name of entity at specified leaderboard position, default is "None"
-- `%survtop_top_wealth_{position}%`: wealth of entity at specified leaderboard position, default is "0"
-
-You may find **entity stats placeholders** below. Note that if {name} is omitted e.g. `%survtop_entity_position%`, then the name of the sender is used instead (i.e. stats retrieved are those of the sender).
-- `%survtop_entity_position_{name}%`: position of entity for its given name, default is "None"  
-- `%survtop_entity_total_wealth_{name}%`: total wealth of entity as last calculated in leaderboard update, default is "0"  
-- `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update, default is "0"  
-- `%survtop_entity_bal_wealth_{name}%`: balance wealth of entity as last calculated in leaderboard update, default is "0"
-
 # Miscellaneous Options
 
 The field below is classified as a miscellaneous option since it is irrelevant for most users.
@@ -198,3 +184,17 @@ Note that there are two additional permission nodes without commands, `survtop.s
 -   The 3rd and 4th line will be automatically updated with information about the player at that particular position.
 -   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
 -   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
+
+# PlaceholderAPI Support
+
+The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
+
+You may find **leaderboard placeholders** below.  
+- `%survtop_top_name_{position}%`: name of entity at specified leaderboard position, default is "None"
+- `%survtop_top_wealth_{position}%`: wealth of entity at specified leaderboard position, default is "0"
+
+You may find **entity stats placeholders** below. Note that if {name} is omitted e.g. `%survtop_entity_position%`, then the name of the sender is used instead (i.e. stats retrieved are those of the sender).
+- `%survtop_entity_position_{name}%`: position of entity for its given name, default is "None"  
+- `%survtop_entity_total_wealth_{name}%`: total wealth of entity as last calculated in leaderboard update, default is "0"  
+- `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update, default is "0"  
+- `%survtop_entity_bal_wealth_{name}%`: balance wealth of entity as last calculated in leaderboard update, default is "0"
