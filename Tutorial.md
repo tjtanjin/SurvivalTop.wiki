@@ -21,7 +21,7 @@ General options are found under the **General Configurations** section and the f
 - `lang-file`: en.yml
 - `use-gui-stats`: true
 
-By default, the plugin comes in the English language. However, you can easily create a file in another language, drop it within the lang folder of the plugin and then update the lang-file field above in your config.yml to use the new file.
+By default, the plugin comes in the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
 The `use-gui-stats` defaults to true to provide a detailed GUI for viewing entity stats including individual block/spawner/container item breakdowns. If set to false, then only basic entity stats will be shown in chat without detailed breakdown.
 
