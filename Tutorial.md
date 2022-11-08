@@ -89,7 +89,7 @@ A future update will make the list of containers configurable as well.
 Inventory option is straightforward to work with and is found under the **Inventory Integration** section of `config.yml`. It contains only one field of interest:
 - `include-inventory`: false
 
-By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in the inventory are configured within `inventories.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.1.0**, only players who are **online** will have their inventories included in calculations.
+By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. Note that as of **version 2.1.0**, only players who are **online** will have their inventories included in calculations.
 
 # Leaderboard Options
 
