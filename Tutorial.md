@@ -180,12 +180,13 @@ Note that there are two additional permission nodes without commands, `survtop.s
 
 # PlaceholderAPI Support
 
-The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support with the following variables:
+The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
 
-Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
-  
+You may find **leaderboard placeholders** below.  
 - `%survtop_top_name_{position}%`: name of entity at specified leaderboard position  
 - `%survtop_top_wealth_{position}%`: wealth of entity at specified leaderboard position  
+
+You may find **Entity Stats Placeholders** below. Note that if {name} omitted e.g. `%survtop_entity_position%`, then the name of the sender is used instead (i.e. stats retrieved are those of the sender).
 - `%survtop_entity_position_{name}%`: position of entity for its given name  
 - `%survtop_entity_total_wealth_{name}%`: total wealth of entity as last calculated in leaderboard update  
 - `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update  
