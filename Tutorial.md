@@ -152,7 +152,7 @@ The plugin comes with the following commands and their associated permission nod
 
 - `/st iteminfo`
   - Permission Node: survtop.iteminfo
-  - Description: view balance, block, spawner, container and inventory item values
+  - Description: view balance, block, spawner, container and inventory item values info
 
 **Commands Recommended for Admins:**
 - `/st stats <name>`
