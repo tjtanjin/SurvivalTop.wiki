@@ -160,3 +160,16 @@ The plugin comes with the following commands and their associated permission nod
   - Description: reload the plugin
 
 Note that there are two additional permission nodes without commands, `survtop.sign.add` and `survtop.sign.remove` that gives a player permission to place or break leaderboard signs. These permissions are recommended to be for admins as well.
+
+# Leaderboard Signs Setup
+
+-   Place a wall sign and type the following:
+    -   1st line of sign:  `survivaltop`
+    -   2nd line of sign: `<rank>`
+ 
+-   Note that the  **<rank>**  above refers to the leaderboard rank that you wish to set the sign for. So for example, here is what you will type exactly for a leaderboard rank 1 sign:
+    -   1st line of sign: `survivaltop`
+    -   2nd line of sign:  `1`
+-   The 3rd and 4th line will be automatically updated with information about the player at that particular position.
+-   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
+-   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
