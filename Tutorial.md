@@ -163,6 +163,10 @@ Note that there are two additional permission nodes without commands, `survtop.s
 
 # Leaderboard Signs Setup
 
+<p align="center">
+  <img src="https://imgur.com/TaZOhsV.gif" />
+</p>
+
 -   Place a wall sign and type the following:
     -   1st line of sign:  `survivaltop`
     -   2nd line of sign: `<rank>`
