@@ -124,3 +124,39 @@ By default, `use-gui-stats` is set to true to provide a detailed GUI for viewing
 For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false may help a bit with performance.
 
 The `town-block-size` option is specific for [Towny Advanced](https://www.spigotmc.org/resources/towny-advanced.72694/) users. This option basically has to be the same as the town block size set in your Towny Advanced config.
+
+# Commands & Permissions
+
+The plugin comes with the following commands and their associated permission nodes:
+
+**Commands Recommended for Players:**
+- `/st help`
+  - Permission Node: survtop.help
+  - Description: list all commands
+  
+- `/st stats`
+  - Permission Node: survtop.stats.self
+  - Description: view your own wealth stats
+
+- `/st top`
+  - Permission Node: survtop.top
+  - Description: view wealth leaderboard
+
+- `/st landinfo`
+  - Permission Node: survtop.landinfo
+  - Description: view block, spawner and container item values
+
+**Commands Recommended for Admins:**
+- `/st stats <name>`
+  - Permission Node: survtop.stats.others
+  - Description: view wealth stats of others
+  
+- `/st update`
+  - Permission Node: survtop.update
+  - Description: trigger an update for the leaderboard
+
+- `/st reload`
+  - Permission Node: survtop.reload
+  - Description: reload the plugin
+
+Note that there are two additional permission nodes without commands, `survtop.sign.add` and `survtop.sign.remove` that gives a player permission to place or break leaderboard signs. These permissions are recommended to be for admins as well.
