@@ -1,6 +1,6 @@
 # Introduction
 
-SurvivalTop is a plugin aimed at providing server owners with the flexibility of determining a player's net worth. The plugin is non-intrusive and does not seek to modify any aspects of the gameplay apart from providing the means for ranking players based on their worth. 
+**SurvivalTop** is a plugin aimed at providing server owners with the flexibility of determining a player's net worth. The plugin is non-intrusive and does not seek to modify any aspects of the gameplay apart from providing the means for ranking players based on their worth. 
 
 Additionally, it integrates with a wide variety of land claim plugins and group plugins, allowing for many different possible combinations of leaderboards.
 
