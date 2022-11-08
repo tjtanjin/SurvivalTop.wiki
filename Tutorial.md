@@ -186,7 +186,7 @@ You may find **leaderboard placeholders** below.
 - `%survtop_top_name_{position}%`: name of entity at specified leaderboard position  
 - `%survtop_top_wealth_{position}%`: wealth of entity at specified leaderboard position  
 
-You may find **entity stats placeholders** below. Note that if {name} omitted e.g. `%survtop_entity_position%`, then the name of the sender is used instead (i.e. stats retrieved are those of the sender).
+You may find **entity stats placeholders** below. Note that if {name} is omitted e.g. `%survtop_entity_position%`, then the name of the sender is used instead (i.e. stats retrieved are those of the sender).
 - `%survtop_entity_position_{name}%`: position of entity for its given name  
 - `%survtop_entity_total_wealth_{name}%`: total wealth of entity as last calculated in leaderboard update  
 - `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update  
