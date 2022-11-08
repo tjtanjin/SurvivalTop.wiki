@@ -124,7 +124,7 @@ By default, `storage-type` is set to None and you can ignore this entire section
 
 The remaining options of this section are only relevant if you are using MySQL and knowledge of these options are assumed if you choose to use this option.
 
-# PlaceholderAPI Support
+# PlaceholderAPI Options
 
 The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
 
