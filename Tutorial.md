@@ -47,7 +47,7 @@ Once `enable-group` is set to true and a valid `group-type` is provided, Surviva
 
 # Balance Options
 
-Balance option is the simplest option to work with and is found under the **Balance Integration** section of `config.yml`. It contains only one field of interest:
+Balance option is a straightforward option to work with and is found under the **Balance Integration** section of `config.yml`. It contains only one field of interest:
 - `include-bal`: false
 
 By default, it is set to false. If set to true, it requires [Vault](https://www.spigotmc.org/resources/vault.34315/) as well as an economy plugin. Otherwise, this option will refuse to work.
@@ -75,7 +75,7 @@ The list of supported valid land types as of **version 2.0.2** are as listed bel
 
 `include-spawners` and `include-containers` are both very straightforward options. If both remain false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take them into account.
 
-Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.0.2**, the following are considered for containers:
+Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.1.0**, the following are considered for containers:
 - Chest
 - Trapped Chest
 - Hopper
@@ -83,6 +83,13 @@ Values for `blocks`, `spawners` and `containers` are configured within their res
 - Dropper
 
 A future update will make the list of containers configurable as well.
+
+# Inventory Options
+
+Inventory option is straightforward to work with and is found under the **Inventory Integration** section of `config.yml`. It contains only one field of interest:
+- `include-inventory`: false
+
+By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in the inventory are configured within `inventories.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.1.0**, only players who are **online** will have their inventories included in calculations.
 
 # Leaderboard Options
 
