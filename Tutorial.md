@@ -47,7 +47,7 @@ Once `enable-group` is set to true and a valid `group-type` is provided, Surviva
 
 # Balance Options
 
-Balance option is the simplest option to work with and is found under the **Vault Integration** section of `config.yml`. It contains only one field of interest:
+Balance option is the simplest option to work with and is found under the **Balance Integration** section of `config.yml`. It contains only one field of interest:
 - `include-bal`: false
 
 By default, it is set to false. If set to true, it requires [Vault](https://www.spigotmc.org/resources/vault.34315/) as well as an economy plugin. Otherwise, this option will refuse to work.
