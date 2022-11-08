@@ -13,6 +13,7 @@ land-type: GriefPrevention
 include-spawners: true 
 include-containers: true  
 include-bal: true
+include-inventory: true
 ```
 In the above case, leaderboard will show individual players based on their wealth.
 
@@ -27,12 +28,13 @@ land-type: GriefPrevention
 include-spawners: true 
 include-containers: true  
 include-bal: true
+include-inventory: true
 ```
 In the above case, leaderboard will show mcMMO parties based on their total wealth.
 
 # FactionsUUID Land + FactionsUUID Groups
 
-The following setup would be a standard for **Factions** servers where the `land-type` is **FactionsUuid** and the `group-type` is also **FactionsUuid** (i.e. entity refers to group). In the example below, all land options are enabled but the balance option is disabled. 
+The following setup would be a standard for **Factions** servers where the `land-type` is **FactionsUuid** and the `group-type` is also **FactionsUuid** (i.e. entity refers to group). In the example below, all wealth options are enabled but the balance option is disabled. 
 ```
 enable-group: true 
 group-type: FactionsUuid   
@@ -41,12 +43,13 @@ land-type: FactionsUuid
 include-spawners: true 
 include-containers: true  
 include-bal: false
+include-inventory: true
 ```
 In the above case, leaderboard will show FactionsUuid groups based on their total wealth.
 
 # KingdomsX Land + KingdomsX Groups
 
-The following setup would be a standard for **KingdomsX** servers where the `land-type` is **KingdomsX** and the `group-type` is also **KingdomsX** (i.e. entity refers to group). In the example below, all land options are enabled but the balance option is disabled. 
+The following setup would be a standard for **KingdomsX** servers where the `land-type` is **KingdomsX** and the `group-type` is also **KingdomsX** (i.e. entity refers to group). In the example below, all wealth options are enabled but the balance and inventory options are disabled. 
 ```
 enable-group: true 
 group-type: KingdomsX  
@@ -55,6 +58,7 @@ land-type: KingdomsX
 include-spawners: true 
 include-containers: true  
 include-bal: false
+include-inventory: false
 ```
 In the above case, leaderboard will show KingdomsX groups based on their total wealth.
 
@@ -69,12 +73,13 @@ land-type: UltimateClaims
 include-spawners: false 
 include-containers: false 
 include-bal: true
+include-inventory: true
 ```
 In the above case, leaderboard will show Parties groups based on their total wealth.
 
 # TownyAdvanced Land + Town Groups
 
-The following setup shows the use of **TownyAdvanced** as the `land-type` with `group-type` being the **TownyAdvancedTown** (i.e. entity refers to group). It also has balance enabled but all land options disabled.
+The following setup shows the use of **TownyAdvanced** as the `land-type` with `group-type` being the **TownyAdvancedTown** (i.e. entity refers to group). It also has balance enabled but all other wealth options disabled.
 ```
 enable-group: true 
 group-type: TownyAdvancedTown  
@@ -83,12 +88,13 @@ land-type: TownyAdvanced
 include-spawners: false 
 include-containers: false 
 include-bal: true
+include-inventory: false
 ```
 In the above case, leaderboard will show Towny Advanced groups (grouping done based on Town, see next example for Nation) based on their total wealth.
 
 # TownyAdvanced Land + Nation Groups
 
-The following setup shows the use of **TownyAdvanced** as the `land-type` with `group-type` being the **TownyAdvancedNation** (i.e. entity refers to group). It also has balance enabled but all land options disabled.
+The following setup shows the use of **TownyAdvanced** as the `land-type` with `group-type` being the **TownyAdvancedNation** (i.e. entity refers to group). It also has balance enabled but all other wealth options disabled.
 ```
 enable-group: true 
 group-type: TownyAdvancedNation  
@@ -97,6 +103,7 @@ land-type: TownyAdvanced
 include-spawners: false 
 include-containers: false 
 include-bal: true
+include-inventory: false
 ```
 In the above case, leaderboard will show Towny Advanced groups (grouping done based on Nation, see previous example for Town) based on their total wealth.
 
@@ -111,5 +118,6 @@ land-type: GriefPrevention
 include-spawners: true 
 include-containers: true 
 include-bal: true
+include-inventory: true
 ```
 In the above case, leaderboard will show FactionsUuid groups, based on their total wealth (calculated by the grief prevention claims of the players in the same faction). See how weird it is now? Please reconsider this setup.
