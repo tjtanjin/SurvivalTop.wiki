@@ -35,7 +35,7 @@ Group Options can be found within the **Group Configurations** section. In parti
 
 By default, `enable-group` is set to false and `group-type` is completely ignored. However, if `enable-group` is set to true, then a valid `group-type` needs to be set as well. Otherwise, the group option will **refuse to work**. Recall that if `enable-group` is set to true, then entity throughout the whole plugin would refer to a group.
 
-The list of supported valid group types as of **version 2.0.2** are as listed below:
+The list of supported valid group types as of **version 2.1.0** are as listed below:
 - [FactionsUuid](https://www.spigotmc.org/resources/factionsuuid.1035/)  
 - [KingdomsX](https://www.spigotmc.org/resources/kingdomsx.77670/)  
 - [mcMMOParty](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/)  
@@ -62,7 +62,7 @@ Land options look like a daunting section but the setup is actually very straigh
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well.
 
-The list of supported valid land types as of **version 2.0.2** are as listed below:
+The list of supported valid land types as of **version 2.1.0** are as listed below:
 - [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
 - [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-19.11480/)
 - [UltimateClaims](https://github.com/songoda/UltimateClaims)
