@@ -1,4 +1,3 @@
-
 # Overview
 
 Before we go into the setup, here's a quick overview to understand the structure of the plugin. Firstly, as of **version 2.0.0** the term `entity` is used widely throughout the entire plugin. Entity refers to either a player or a group and this is dependent on the `enable-group` option within the `config.yml` file. For the sake of clarity, entity refers to a player if `enable-group` is set to false. Otherwise, entity refers to a group if `enable-group` is set to true.
@@ -9,7 +8,7 @@ Now that we are clear on the above, there are two primary ways for calculating a
 
 The choice to include balance is managed via the `include-bal` option while the the choice to include land claims is managed via the `include-land` option, both found within the `config.yml` file.
 
-More information on the [group options](#group-options), [balance options](#balance-options) and [land options](#land-options) can be found in their respective sections. You may also refer to [example setups](#example-setups) that may aid your understanding in the configuration of the plugin.
+The important sections that users are strongly advised to look at during setup are [group options](#group-options), [balance options](#balance-options) and [land options](#land-options), which can be found in their respective sections. You may also refer to [example setups](#example-setups) that may aid your understanding in the configuration of the plugin.
 
 # Initial Setup
 
@@ -18,8 +17,8 @@ The initial setup of the plugin is very simple. By default, all options in `conf
 # Group Options
 
 Group Options are found at the very top of the `config.yml` file under the **Generation Configurations** section. In particular, the following two fields are of our interest when managing group options:
-- `enable-group`: true or false
-- `group-type`: valid group type
+- `enable-group`: false
+- `group-type`: FactionsUuid
 
 By default, `enable-group` is set to false and `group-type` is completely ignored. However, if `enable-group` is set to true, then a valid `group-type` needs to be set as well. Otherwise, the group option will **refuse to work**. Recall that if `enable-group` is set to true, then entity throughout the whole plugin would refer to a group.
 
@@ -36,29 +35,92 @@ Once `enable-group` is set to true and a valid `group-type` is provided, Surviva
 # Balance Options
 
 Balance option is the simplest option to work with and is found under the **Vault Integration** section of `config.yml`. It contains only one field of interest:
-- `include-bal`: true or false
+- `include-bal`: false
 
 By default, it is set to false. If set to true, it requires [Vault](https://www.spigotmc.org/resources/vault.34315/) as well as an economy plugin. Otherwise, this option will refuse to work.
 
 # Land Options
 
 Land options look like a daunting section but the setup is actually very straightforward. The fields of our interest can be found under the **Land Claim Plugin Integration** section and are as listed below:
-- `include-land`: true or false
-- `land-type`: valid land type
-- `include-spawners`: true or false
-- `include-containers`: true or false
+- `include-land`: false
+- `land-type`: GriefPrevention
+- `include-spawners`: false
+- `include-containers`: false
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well.
 
 The list of supported valid land types as of **version 2.0.2** are as listed below:
-- GriefPrevention  
-- Residence  
-- UltimateClaims  
-- GriefDefender  
-- KingdomsX  
-- CrashClaim  
-- FactionsUuid  
-- RedProtect  
-- TownyAdvanced
+- [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
+- [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-19.11480/)
+- [UltimateClaims](https://github.com/songoda/UltimateClaims)
+- [GriefDefender](https://www.spigotmc.org/resources/1-12-2-1-19-2-griefdefender-claim-plugin-grief-prevention-protection.68900/)
+- [KingdomsX](https://www.spigotmc.org/resources/kingdomsx.77670/)
+- [CrashClaim](https://www.spigotmc.org/resources/crashclaim-claiming-plugin.94037/)
+- [FactionsUuid](https://www.spigotmc.org/resources/factionsuuid.1035/)
+- [RedProtect](https://www.spigotmc.org/resources/redprotect-anti-grief-server-protection-region-management-1-7-1-18.15841/)
+- [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/)
 
-# Example Setups
+`include-spawners` and `include-containers` are both very straightforward options. If both remain false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take them into account.
+
+Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.0.2**, the following are considered for containers:
+- Chest
+- Trapped Chest
+- Hopper
+- Dispenser
+- Dropper
+
+A future update will make the list of containers configurable as well.
+
+# Leaderboard Options
+
+The leaderboard fields are easy to understand and can be found within the **Leaderboard Configuration** section. They are as listed below:
+- `update-interval`: 3600
+- `update-on-start`: false  
+- `minimum-wealth`: 0
+
+By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option also defaults to false which means the leaderboard will not perform an initial update on server start. 
+
+Finally, the `minimum-wealth` option allows you to set a minimum wealth that an entity must have before they are included in the leaderboard. This is useful for setting a threshold for appearing on the leaderboard!
+
+# Storage Options
+
+Storage is optional for the functionality of this plugin and for the majority of the users, it is likely that this will be disabled. There is little reason to store the leaderboard unless for example, you have your own website that you wish to show the leaderboard on as well (in which case, storing it in MySQL and pulling the information from it is a viable use case).
+
+Storage options can be found in the Storage Configurations section and comes with the following fields:
+- `storage-type`: None
+- `host`: 127.0.0.1
+- `port`: 3306  
+- `user`: survtop  
+- `password`: password  
+- `database-name`: survtop  
+- `table-name`: survtop
+
+Firstly, the following options are available for `storage-type`:
+- None
+- YAML
+- MySQL
+
+By default, `storage-type` is set to None and you can ignore this entire section. If set to MySQL, you will need some knowledge on setting up a MySQL server for storing the leaderboard data. If set to YAML, then the creation of the YAML files are automatically done for you so there is no additional work required of you. 
+
+The remaining options of this section are only relevant if you are using MySQL and knowledge of these options are assumed if you choose to use this option.
+
+# Language Options
+
+The language option can be found under the **Generation Configurations** section and contains one field as shown below:
+
+- `lang-file`: en.yml
+
+By default, the plugin comes in the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
+
+# Miscellaneous Options
+
+The following fields are classified as miscellaneous options since they are not necessarily required to be tweaked for most users.
+
+- `use-gui-stats`: true
+- `town-block-size`: 16
+
+By default, `use-gui-stats` is set to true to provide a detailed GUI for viewing entity stats including individual block/spawner/container item breakdowns. If set to false, then only basic entity stats will be shown in chat without detailed breakdown.
+
+For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false may help a bit with performance.
+
+The `town-block-size` option is specific for [Towny Advanced](https://www.spigotmc.org/resources/towny-advanced.72694/) users. This option basically has to be the same as the town block size set in your Towny Advanced config.
