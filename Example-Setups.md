@@ -1,4 +1,4 @@
-# Summary
+# Overview
 
 Given the flexibility of the plugin, it is impossible to cover every possible combinations of usage. The following examples below try to show the most common use cases. Note that only the relevant fields are shown to keep the page condensed. If you require any assistance with a specific setup, please reach out for help on our **[discord](https://discord.gg/X8VSdZvBQY).**
 
