@@ -5,7 +5,7 @@ SurvivalTop is a plugin aimed at providing server owners with the flexibility of
 Additionally, it integrates with a wide variety of land claim plugins and group plugins, allowing for many different possible combinations of leaderboards.
 
 # Support
-Support is primarily provided on **[discord](https://discord.com/invite/X8VSdZvBQY)**. Alternatively, you may also create a github issue although there may be a longer delay in getting a response on github.
+Before reaching out for support, users are advised to look through the tutorial section to ensure that they have done the setup correctly. Should one require further assistance, support is primarily provided on **[discord](https://discord.com/invite/X8VSdZvBQY)**. Alternatively, you may also create a github issue although there may be a longer delay in getting a response on github.
 
 # Contribution
 
