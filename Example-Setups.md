@@ -100,7 +100,7 @@ include-bal: true
 ```
 In the above case, leaderboard will show Towny Advanced groups (grouping done based on Nation, see previous example for Town) based on their total wealth.
 
-# GriefPrevention + FactionsUUID Groups
+# GriefPrevention Land + FactionsUUID Groups
 
 No seriously why are you looking at this section... Is this setup possible? Yes! But you should really be wondering why you would set `land-type` to **GriefPrevention** and then use **FactionsUuid** as the `group-type`... Other wonky combinations such as using KingdomsX with TownyAdvanced is entirely possible as well but one should really question that decision! Assuming all features are enabled, then you would get the following setup.
 ```
