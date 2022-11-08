@@ -178,7 +178,7 @@ Note that there are two additional permission nodes without commands, `survtop.s
 -   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
 -   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
 
-# PAPI Support
+# PlaceholderAPI Support
 
 The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support with the following variables:
 
