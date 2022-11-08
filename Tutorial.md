@@ -16,7 +16,7 @@ The initial setup of the plugin is very simple. By default, all options in `conf
 
 # General Options
 
-General options are found under the **General Configurations** section and the fields are as listed below:
+General options are found at the very top of `config.yml` under the **General Configurations** section and the fields are as listed below:
 
 - `lang-file`: en.yml
 - `use-gui-stats`: true
@@ -29,7 +29,7 @@ For small servers without the computing resources or enormous servers that are v
 
 # Group Options
 
-Group Options are found at the very top of the `config.yml` file under the **Generation Configurations** section. In particular, the following two fields are of our interest when managing group options:
+Group Options can be found within the **Group Configurations** section. In particular, the following two fields are of our interest when managing group options:
 - `enable-group`: false
 - `group-type`: FactionsUuid
 
