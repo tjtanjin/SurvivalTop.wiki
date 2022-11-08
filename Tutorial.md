@@ -14,6 +14,19 @@ The important sections that users are strongly advised to look at during setup a
 
 The initial setup of the plugin is very simple. By default, all options in `config.yml` are disabled so the likelihood of the plugin not running on server start is practically 0. Simply **[download the JAR file from spigot](https://www.spigotmc.org/resources/survivaltop.96737/)**, drop it into your server and do a quick restart!
 
+# General Options
+
+General options are found under the **General Configurations** section and the fields are as listed below:
+
+- `lang-file`: en.yml
+- `use-gui-stats`: true
+
+By default, the plugin comes in the English language. However, you can easily create a file in another language, drop it within the lang folder of the plugin and then update the lang-file field above in your config.yml to use the new file.
+
+The `use-gui-stats` defaults to true to provide a detailed GUI for viewing entity stats including individual block/spawner/container item breakdowns. If set to false, then only basic entity stats will be shown in chat without detailed breakdown.
+
+For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false may help a bit with performance.
+
 # Group Options
 
 Group Options are found at the very top of the `config.yml` file under the **Generation Configurations** section. In particular, the following two fields are of our interest when managing group options:
@@ -104,24 +117,11 @@ By default, `storage-type` is set to None and you can ignore this entire section
 
 The remaining options of this section are only relevant if you are using MySQL and knowledge of these options are assumed if you choose to use this option.
 
-# Language Options
-
-The language option can be found under the **Generation Configurations** section and contains one field as shown below:
-
-- `lang-file`: en.yml
-
-By default, the plugin comes in the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
-
 # Miscellaneous Options
 
-The following fields are classified as miscellaneous options since they are not necessarily required to be tweaked for most users.
+The field below is classified as a miscellaneous option since it is irrelevant for most users.
 
-- `use-gui-stats`: true
 - `town-block-size`: 16
-
-By default, `use-gui-stats` is set to true to provide a detailed GUI for viewing entity stats including individual block/spawner/container item breakdowns. If set to false, then only basic entity stats will be shown in chat without detailed breakdown.
-
-For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false may help a bit with performance.
 
 The `town-block-size` option is specific for [Towny Advanced](https://www.spigotmc.org/resources/towny-advanced.72694/) users. This option basically has to be the same as the town block size set in your Towny Advanced config.
 
