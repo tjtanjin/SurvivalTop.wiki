@@ -150,9 +150,9 @@ The plugin comes with the following commands and their associated permission nod
   - Permission Node: survtop.top
   - Description: view wealth leaderboard
 
-- `/st landinfo`
-  - Permission Node: survtop.landinfo
-  - Description: view block, spawner and container item values
+- `/st iteminfo`
+  - Permission Node: survtop.iteminfo
+  - Description: view block, spawner, container and inventory item values
 
 **Commands Recommended for Admins:**
 - `/st stats <name>`
