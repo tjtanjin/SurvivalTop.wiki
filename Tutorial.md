@@ -9,7 +9,7 @@ Now that we are clear on the above, there are three primary ways for calculating
 
 The choice to include balance, land claims and inventory is managed via the `include-bal`, `include-land` and `include-inventory` options respectively. All these options can be found within the `config.yml` file.
 
-The important sections that users are strongly advised to look at during setup are [group options](#group-options), [balance options](#balance-options), [land options](#land-options) and [inventory options](#inventory-options), which can be found in their respective sections. You may also refer to [example setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups) that may aid your understanding in the configuration of the plugin.
+The important sections that users are strongly advised to look at during setup are [group options](#group-options), [balance options](#balance-options), [land options](#land-options) and [inventory options](#inventory-options). You may also refer to [example setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups) that may aid your understanding in the configuration of the plugin.
 
 # Initial Setup
 
