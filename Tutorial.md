@@ -200,7 +200,3 @@ You may find **entity stats placeholders** below. Note that if {name} is omitted
 - `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update, default is "0"  
 - `%survtop_entity_bal_wealth_{name}%`: balance wealth of entity as last calculated in leaderboard update, default is "0"
 - `%survtop_entity_inv_wealth_{name}%`: inventory wealth of entity as last calculated in leaderboard update, default is "0"
-
-# Known Incompatibilities
-
-- The SaberFactions `group-type` may only be used together with the `SaberFactions/FactionsUuid` land-type. That is to say, all other `land-type` will not work with SaberFactions as `group-type`.
