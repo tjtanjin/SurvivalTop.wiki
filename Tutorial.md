@@ -78,7 +78,7 @@ The list of supported valid land types as of **version 2.1.1** are as listed bel
 
 `include-spawners` and `include-containers` are both very straightforward options. If both are set to false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take spawners and containers into account.
 
-Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.1.1**, the following are considered for containers:
+Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.1.1**, the following are considered for containers:
 - Chest
 - Trapped Chest
 - Hopper
@@ -92,7 +92,7 @@ A future update will make the list of containers configurable as well.
 Inventory option is straightforward to work with and is found under the **Inventory Integration** section of `config.yml`. It contains only one field of interest:
 - `include-inventory`: false
 
-By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. Note that as of **version 2.1.1**, only players who are **online** will have their inventories included in calculations.
+By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.1.1**, only players who are **online** will have their inventories included in calculations.
 
 # Leaderboard Options
 
