@@ -62,7 +62,7 @@ Land options look like a daunting section but the setup is actually very straigh
 - `include-spawners`: false
 - `include-containers`: false
 
-By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well.
+By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
 
 The list of supported valid land types as of **version 2.1.1** are as listed below:
 - [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
@@ -76,7 +76,7 @@ The list of supported valid land types as of **version 2.1.1** are as listed bel
 - [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/)
 - [SaberFactions](https://www.spigotmc.org/resources/saberfactions-1-8-1-19-x-discord-saber-pw-the-complete-factions-solution.69771/)
 
-`include-spawners` and `include-containers` are both very straightforward options. If both remain false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take them into account.
+`include-spawners` and `include-containers` are both very straightforward options. If both are set to false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take spawners and containers into account.
 
 Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.1.1**, the following are considered for containers:
 - Chest
@@ -118,7 +118,7 @@ Storage options can be found in the Storage Configurations section and comes wit
 - `database-name`: survtop  
 - `table-name`: survtop
 
-Firstly, the following options are available for `storage-type`:
+Note that the following three options are available for `storage-type`:
 - None
 - YAML
 - MySQL
