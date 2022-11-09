@@ -36,13 +36,14 @@ Group Options can be found within the **Group Configurations** section. In parti
 
 By default, `enable-group` is set to false and `group-type` is completely ignored. However, if `enable-group` is set to true, then a valid `group-type` needs to be set as well. Otherwise, the group option will **refuse to work**. Recall that if `enable-group` is set to true, then entity throughout the whole plugin would refer to a group.
 
-The list of supported valid group types as of **version 2.1.0** are as listed below:
+The list of supported valid group types as of **version 2.1.1** are as listed below:
 - [FactionsUuid](https://www.spigotmc.org/resources/factionsuuid.1035/)  
 - [KingdomsX](https://www.spigotmc.org/resources/kingdomsx.77670/)  
 - [mcMMOParty](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/)  
 - [Parties](https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/)  
 - [TownyAdvancedTown](https://www.spigotmc.org/resources/towny-advanced.72694/)  
 - [TownyAdvancedNation](https://www.spigotmc.org/resources/towny-advanced.72694/)
+- [SaberFactions](https://www.spigotmc.org/resources/saberfactions-1-8-1-19-x-discord-saber-pw-the-complete-factions-solution.69771/)
 
 Once `enable-group` is set to true and a valid `group-type` is provided, SurvivalTop will now calculate wealth based on groups. In other words, the net worth of all players within a group will be summed up together to give the total net worth of a group that is shown in the stats or leaderboard.
 
@@ -63,7 +64,7 @@ Land options look like a daunting section but the setup is actually very straigh
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well.
 
-The list of supported valid land types as of **version 2.1.0** are as listed below:
+The list of supported valid land types as of **version 2.1.1** are as listed below:
 - [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
 - [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-19.11480/)
 - [UltimateClaims](https://github.com/songoda/UltimateClaims)
@@ -73,10 +74,11 @@ The list of supported valid land types as of **version 2.1.0** are as listed bel
 - [FactionsUuid](https://www.spigotmc.org/resources/factionsuuid.1035/)
 - [RedProtect](https://www.spigotmc.org/resources/redprotect-anti-grief-server-protection-region-management-1-7-1-18.15841/)
 - [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/)
+- [SaberFactions](https://www.spigotmc.org/resources/saberfactions-1-8-1-19-x-discord-saber-pw-the-complete-factions-solution.69771/)
 
 `include-spawners` and `include-containers` are both very straightforward options. If both remain false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take them into account.
 
-Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.1.0**, the following are considered for containers:
+Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. Note that as of **version 2.1.1**, the following are considered for containers:
 - Chest
 - Trapped Chest
 - Hopper
@@ -90,7 +92,7 @@ A future update will make the list of containers configurable as well.
 Inventory option is straightforward to work with and is found under the **Inventory Integration** section of `config.yml`. It contains only one field of interest:
 - `include-inventory`: false
 
-By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. Note that as of **version 2.1.0**, only players who are **online** will have their inventories included in calculations.
+By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. Note that as of **version 2.1.1**, only players who are **online** will have their inventories included in calculations.
 
 # Leaderboard Options
 
