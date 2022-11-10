@@ -73,7 +73,7 @@ container-type:
   - TRAPPED_CHEST
 ```
 
-By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
+By default, `include-land`, `include-spawners` and `include-containers` are set to false and the values of `land-type` and `container-type` are ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
 
 The list of supported valid land types as of **version 2.1.1** are as listed below:
 - [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
@@ -89,7 +89,7 @@ The list of supported valid land types as of **version 2.1.1** are as listed bel
 
 `include-spawners` and `include-containers` are both very straightforward options. If both are set to false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take spawners and containers into account.
 
-Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default.
+Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default as shown above.
 
 # Inventory Options
 
