@@ -34,8 +34,10 @@ For small servers without the computing resources or enormous servers that are v
 # Group Options
 
 Group Options can be found within the **Group Configurations** section. In particular, the following two fields are of our interest when managing group options:
-- `enable-group`: false
-- `group-type`: FactionsUuid
+```
+enable-group: false
+group-type: FactionsUuid
+```
 
 By default, `enable-group` is set to false and `group-type` is completely ignored. However, if `enable-group` is set to true, then a valid `group-type` needs to be set as well. Otherwise, the group option will **refuse to work**. Recall that if `enable-group` is set to true, then entity throughout the whole plugin would refer to a group.
 
@@ -53,21 +55,22 @@ Once `enable-group` is set to true and a valid `group-type` is provided, Surviva
 # Balance Options
 
 Balance option is a straightforward option to work with and is found under the **Balance Integration** section of `config.yml`. It contains only one field of interest:
-- `include-bal`: false
-
+```
+include-bal: false
+```
 By default, it is set to false. If set to true, it requires [Vault](https://www.spigotmc.org/resources/vault.34315/) as well as an economy plugin. Otherwise, this option will **refuse to work**.
 
 # Land Options
 
 Land options look like a daunting section but the setup is actually very straightforward. The fields of our interest can be found under the **Land Claim Plugin Integration** section and are as listed below:
-- `include-land`: false
-- `land-type`: GriefPrevention
-- `include-spawners`: false
-- `include-containers`: false
-- `container-type`:
 ```
-- CHEST
-- TRAPPED_CHEST
+- include-land: false
+- land-type: GriefPrevention
+- include-spawners: false
+- include-containers: false
+- container-type:
+  - CHEST
+  - TRAPPED_CHEST
 ```
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
