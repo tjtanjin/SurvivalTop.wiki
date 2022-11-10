@@ -206,6 +206,9 @@ You may find **leaderboard placeholders** below.
 You may find **entity stats placeholders** below. Note that if {name} is omitted e.g. `%survtop_entity_position%`, then the name of the sender is used instead (i.e. stats retrieved are those of the sender).
 - `%survtop_entity_position_{name}%`: position of entity for its given name, default is "None"  
 - `%survtop_entity_total_wealth_{name}%`: total wealth of entity as last calculated in leaderboard update, default is "0"  
-- `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update, default is "0"  
 - `%survtop_entity_bal_wealth_{name}%`: balance wealth of entity as last calculated in leaderboard update, default is "0"
+- `%survtop_entity_land_wealth_{name}%`: land wealth of entity as last calculated in leaderboard update, default is "0"
+- `%survtop_entity_block_wealth_{name}%`: block wealth of entity as last calculated in leaderboard update, default is "0"
+- `%survtop_entity_spawner_wealth_{name}%`: spawner wealth of entity as last calculated in leaderboard update, default is "0"
+- `%survtop_entity_container_wealth_{name}%`: container wealth of entity as last calculated in leaderboard update, default is "0"
 - `%survtop_entity_inv_wealth_{name}%`: inventory wealth of entity as last calculated in leaderboard update, default is "0"
