@@ -91,22 +91,22 @@ The list of supported valid land types as of **version 2.1.1** are as listed bel
 
 Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default.
 
-A future update will make the list of containers configurable as well.
-
 # Inventory Options
 
 Inventory option is straightforward to work with and is found under the **Inventory Integration** section of `config.yml`. It contains only one field of interest:
-- `include-inventory`: false
-
+```
+include-inventory: false
+```
 By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.1.1**, only players who are **online** will have their inventories included in calculations.
 
 # Leaderboard Options
 
 The leaderboard fields are easy to understand and can be found within the **Leaderboard Configuration** section. They are as listed below:
-- `update-interval`: 3600
-- `update-on-start`: false  
-- `minimum-wealth`: 0
-
+```
+update-interval: 3600
+update-on-start: false  
+minimum-wealth: 0
+```
 By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option also defaults to false which means the leaderboard will not perform an initial update on server start. 
 
 Finally, the `minimum-wealth` option allows you to set a minimum wealth that an entity must have before they are included in the leaderboard. This is useful for setting a threshold for appearing on the leaderboard!
@@ -116,14 +116,15 @@ Finally, the `minimum-wealth` option allows you to set a minimum wealth that an 
 Storage is optional for the functionality of this plugin and for the majority of the users, it is likely that this will be disabled. There is little reason to store the leaderboard unless for example, you have your own website that you wish to show the leaderboard on as well (in which case, storing it in MySQL and pulling the information from it is a viable use case).
 
 Storage options can be found in the Storage Configurations section and comes with the following fields:
-- `storage-type`: None
-- `host`: 127.0.0.1
-- `port`: 3306  
-- `user`: survtop  
-- `password`: password  
-- `database-name`: survtop  
-- `table-name`: survtop
-
+```
+storage-type: None
+host: 127.0.0.1
+port: 3306  
+user: survtop  
+password: password  
+database-name: survtop  
+table-name: survtop
+```
 Note that the following three options are available for `storage-type`:
 - None
 - YAML
@@ -136,9 +137,9 @@ The remaining options of this section are only relevant if you are using MySQL a
 # Miscellaneous Options
 
 The field below is classified as a miscellaneous option since it is irrelevant for most users.
-
-- `town-block-size`: 16
-
+```
+town-block-size: 16
+```
 The `town-block-size` option is specific for [Towny Advanced](https://www.spigotmc.org/resources/towny-advanced.72694/) users. This option basically has to be the same as the town block size set in your Towny Advanced config.
 
 # Commands & Permissions
