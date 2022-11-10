@@ -18,11 +18,11 @@ The initial setup of the plugin is very simple. By default, all options in `conf
 # General Options
 
 General options are found at the very top of `config.yml` under the **General Configurations** section and the fields are as listed below:
-
-- `lang-file`: en.yml
-- `use-gui-stats`: true
-- `use-realtime-stats`: false
-
+```
+- lang-file: en.yml
+- use-gui-stats: true
+- use-realtime-stats: false
+```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
 The `use-gui-stats` defaults to true to show entity stats in a GUI. If `use-realtime-stats` is also set to true, then the GUI will also provide details including individual block/spawner/container/inventory item breakdowns. If `use-gui-stats` is set to false, then only basic entity stats will be shown in chat without detailed breakdown.
