@@ -4,7 +4,7 @@ Given the flexibility of the plugin, it is impossible to cover every possible co
 
 # GriefPrevention Land + No Groups
 
-The following setup shows the use of **GriefPrevention** as the `land-type` with no groups enabled (i.e. entity refers to player). It also has all wealth options enabled (i.e. spawners and containers are also included).
+The following setup shows the use of **GriefPrevention** as the `land-type` with no groups enabled (i.e. entity refers to player). It also has all wealth options enabled.
 ```
 enable-group: false  
 group-type: FactionsUuid   
@@ -19,7 +19,7 @@ In the above case, leaderboard will show individual players based on their wealt
 
 # GriefPrevention Land + mcMMO Party Groups
 
-The following setup shows the use of **GriefPrevention** as the `land-type` with `group-type` being the **mcMMOParty** (i.e. entity refers to group). It also has all wealth options enabled (i.e. spawners and containers are also included).
+The following setup shows the use of **GriefPrevention** as the `land-type` with `group-type` being the **mcMMOParty** (i.e. entity refers to group). It also has all wealth options enabled.
 ```
 enable-group: true
 group-type: mcMMOParty   
@@ -64,7 +64,7 @@ In the above case, leaderboard will show KingdomsX groups based on their total w
 
 # UltimateClaims Land + Parties Groups
 
-The following setup shows the use of **UltimateClaims** as the `land-type` with `group-type` being the **mcMMOParty** (i.e. entity refers to group). It also has all options enabled but excludes spawners and containers in land.
+The following setup shows the use of **UltimateClaims** as the `land-type` with `group-type` being **Parties** (i.e. entity refers to group). It also has all options enabled but excludes spawners and containers in land.
 ```
 enable-group: true 
 group-type: Parties  
