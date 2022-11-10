@@ -19,9 +19,9 @@ The initial setup of the plugin is very simple. By default, all options in `conf
 
 General options are found at the very top of `config.yml` under the **General Configurations** section and the fields are as listed below:
 ```
-- lang-file: en.yml
-- use-gui-stats: true
-- use-realtime-stats: false
+lang-file: en.yml
+use-gui-stats: true
+use-realtime-stats: false
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
