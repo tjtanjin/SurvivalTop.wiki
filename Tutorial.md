@@ -64,11 +64,11 @@ By default, it is set to false. If set to true, it requires [Vault](https://www.
 
 Land options look like a daunting section but the setup is actually very straightforward. The fields of our interest can be found under the **Land Claim Plugin Integration** section and are as listed below:
 ```
-- include-land: false
-- land-type: GriefPrevention
-- include-spawners: false
-- include-containers: false
-- container-type:
+include-land: false
+land-type: GriefPrevention
+include-spawners: false
+include-containers: false
+container-type:
   - CHEST
   - TRAPPED_CHEST
 ```
