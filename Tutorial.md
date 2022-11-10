@@ -64,9 +64,9 @@ Land options look like a daunting section but the setup is actually very straigh
 - `land-type`: GriefPrevention
 - `include-spawners`: false
 - `include-containers`: false
-- `container-type`:
-    - CHEST
-    - TRAPPED_CHEST
+- `container-type`: 
+  \- CHEST
+  \- TRAPPED_CHEST
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the value of `land-type` is ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
 
