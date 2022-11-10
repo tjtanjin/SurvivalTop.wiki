@@ -1,6 +1,6 @@
 # Overview
 
-Given the flexibility of the plugin, it is impossible to cover every possible combinations of usage. The following examples below try to show the most common use cases. Note that only the relevant fields are shown to keep the page condensed. If you require any assistance with a specific setup, please reach out for help on our **[discord](https://discord.gg/X8VSdZvBQY).**
+Given the flexibility of the plugin, it is impossible to cover every possible combinations of usage. The following examples below try to show the most common use cases for various land claim and group plugins. Note that only the relevant fields are shown to keep the page condensed. For other configurations, they can still be found on the [main tutorial](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Tutorial). If you require any assistance with a specific setup, please reach out for help on our **[discord](https://discord.gg/X8VSdZvBQY).**
 
 # GriefPrevention Land + No Groups
 
