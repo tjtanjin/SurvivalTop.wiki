@@ -41,7 +41,7 @@ group-type: FactionsUuid
 
 By default, `enable-group` is set to false and `group-type` is completely ignored. However, if `enable-group` is set to true, then a valid `group-type` needs to be set as well. Otherwise, the group option will **refuse to work**. Recall that if `enable-group` is set to true, then entity throughout the whole plugin would refer to a group.
 
-The list of supported valid group types as of **version 2.1.1** are as listed below:
+The list of supported valid group types as of **version 2.2.0** are as listed below:
 - [FactionsUuid](https://www.spigotmc.org/resources/factionsuuid.1035/)  
 - [KingdomsX](https://www.spigotmc.org/resources/kingdomsx.77670/)  
 - [mcMMOParty](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/)  
@@ -75,7 +75,7 @@ container-type:
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the values of `land-type` and `container-type` are ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
 
-The list of supported valid land types as of **version 2.1.1** are as listed below:
+The list of supported valid land types as of **version 2.2.0** are as listed below:
 - [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
 - [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-19.11480/)
 - [UltimateClaims](https://github.com/songoda/UltimateClaims)
@@ -97,7 +97,7 @@ Inventory option is straightforward to work with and is found under the **Invent
 ```
 include-inventory: false
 ```
-By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.1.1**, only players who are **online** will have their inventories included in calculations.
+By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.2.0**, only players who are **online** will have their inventories included in calculations.
 
 # Leaderboard Options
 
