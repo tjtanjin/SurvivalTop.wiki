@@ -22,10 +22,6 @@ General options are found at the very top of `config.yml` under the **General Co
 lang-file: en.yml
 use-gui-stats: true
 use-realtime-stats: false
-
-# following two options only work for players i.e. if enable-group is false
-filter-last-join: false
-last-join-time: 2592000
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
@@ -35,7 +31,13 @@ The `use-realtime-stats` option is false by default. If true, then the **stats c
 
 For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` and `use-realtime-stats` to false may help slightly with performance.
 
-The next two options, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** i.e. entity = player.
+# Filter Options
+
+The two fields within **Filter Options**, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** i.e. entity = player.
+```
+filter-last-join: false
+last-join-time: 2592000
+```
 
 The `filter-last-join` option is set to false by default and the value of `last-join-time` is ignored. This option is targeted mostly at very old or large servers that may have thousands or even tens of thousands of player data, many of them who no longer play actively and so calculating wealth for them may not be as relevant. With that in mind, the option below serves as a filter to exclude players whose last join time exceeds the limit set below. The lower the value, the more players excluded which will allow you to save plenty of time in making a leaderboard update. In order to use this filter, make sure that `filter-last-join` is set to true and that the `last-join-time` limit is set **in seconds**. 
 
