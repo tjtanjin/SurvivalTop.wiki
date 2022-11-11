@@ -22,6 +22,8 @@ General options are found at the very top of `config.yml` under the **General Co
 lang-file: en.yml
 use-gui-stats: true
 use-realtime-stats: false
+
+# following two options only work for players i.e. if enable-group is false
 filter-last-join: false
 last-join-time: 2592000
 ```
