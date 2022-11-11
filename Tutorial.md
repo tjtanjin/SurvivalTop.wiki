@@ -22,7 +22,7 @@ General options are found at the very top of `config.yml` under the **General Co
 lang-file: en.yml
 use-gui-stats: true
 use-realtime-stats: false
-check-player-last-join: false
+filter-last-join: false
 filter-time: 2592000
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
