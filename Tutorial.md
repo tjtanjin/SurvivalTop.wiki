@@ -22,6 +22,8 @@ General options are found at the very top of `config.yml` under the **General Co
 lang-file: en.yml
 use-gui-stats: true
 use-realtime-stats: false
+check-player-last-join: false
+filter-time: 2592000
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
@@ -30,6 +32,8 @@ The `use-gui-stats` defaults to true to show entity stats in a GUI. If `use-real
 The `use-realtime-stats` option is false by default. If true, then the **stats command** will provide real-time values when executed. Note that real-time calculations take a longer time depending on the claim size, spawner count etc. If this option is false, then **stats command** will provide the last updated/cached values from the leaderboard update. Cached values provide near instant results (very much faster) but are not the latest. If cached values cannot be found, then the plugin defaults to getting real-time stats. Do also note that setting this to false prevents the GUI from showing individual item/block breakdowns.
 
 For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` and `use-realtime-stats` to false may help slightly with performance.
+
+The `use-last-join-filter` is set to false by default and the value of `filter-player-time` is ignored. This option is targeted mostly at very old or large servers that may have thousands or even tens of thousands of player data, many of them who no longer play actively and so calculating wealth for them may not be as relevant. With that in mind, the option below serves as a filter to exclude players whose last join time exceeds the limit set below. The lower the value, the more players excluded which will allow you to save plenty of time in making a leaderboard update. In order to use this filter, make sure that `use-last-join-filter` is set to true and that the `filter-player-time` limit is set in seconds. For example, to only exclude players who have not logged in the past 30 days, you will set `filter-player-time` with a value of **2592000**. Adjust this value accordingly based on your preferences! Note that checking of stats remain unaffected by this option and that if you have enable-group set to true, then this option will be completely ignored.
 
 # Group Options
 
