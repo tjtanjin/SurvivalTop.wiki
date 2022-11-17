@@ -23,15 +23,31 @@ lang-file: 'en.yml'
 # if realtime stats are used as well, then this includes individual item/block breakdowns
 # if false, will provide only basic entity stats in chat without detailed breakdown
 # for servers very worried about lags, consider setting this to false
-use-gui-stats: true
+use-gui-stats: false
 
 # if true, will provide realtime values when the stats command is executed
 # realtime calculations take a longer time depending on the claim size, spawner count etc
-# if false, will provide the last updated/cached values from the leaderboard update
+# if false, will provide the cached value from the previous calculation
 # cached values provide near instant results (very much faster) but are not the latest
+# cache duration specifies in seconds how long cached data is stored
+# cache duration is ignored if realtime stats is used
 # note that if cached values cannot be found, the plugin defaults to getting real time stats
-# note that setting this to false prevents the gui from showing individual item/block breakdowns
 use-realtime-stats: false
+cache-duration: 1800
+
+#####################################################################################
+#                                                                                   #
+#                    Filter Options (not applicable to groups!)                     #
+#                                                                                   #
+#####################################################################################
+
+# the below options only apply if you have enable-group set to false (i.e. entity = player)
+# these options are also mostly applicable to very old or large servers that find leaderboard
+# updates taking a very long time
+# for a full and clearer explanation on how to use this, please take a look at our wiki:
+# https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Tutorial#filter-options
+filter-last-join: false
+filter-player-time: 2592000
 
 #####################################################################################
 #                                                                                   #
@@ -89,6 +105,13 @@ include-containers: false
 container-type:
   - CHEST
   - TRAPPED_CHEST
+
+# the following 2 options are recommended to be left as default to use the heights provided by
+# the land plugin
+# if you wish to adjust this, kindly refer to a more detailed explanation on the wiki:
+# https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Tutorial#land-options
+max-land-height: default
+min-land-height: default
 
 #####################################################################################
 #                                                                                   #
