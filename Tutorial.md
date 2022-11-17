@@ -20,7 +20,7 @@ The initial setup of the plugin is very simple. By default, all options in `conf
 General options are found at the very top of `config.yml` under the **General Configurations** section and the fields are as listed below:
 ```
 lang-file: en.yml
-use-gui-stats: true
+use-gui-stats: false
 use-realtime-stats: false
 cache-duration: 1800
 ```
