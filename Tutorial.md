@@ -22,12 +22,13 @@ General options are found at the very top of `config.yml` under the **General Co
 lang-file: en.yml
 use-gui-stats: true
 use-realtime-stats: false
+cache-duration: 1800
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
 The `use-gui-stats` defaults to true to show entity stats in a GUI. If `use-realtime-stats` is also set to true, then the GUI will also provide details including individual block/spawner/container/inventory item breakdowns. If `use-gui-stats` is set to false, then only basic entity stats will be shown in chat without detailed breakdown.
 
-The `use-realtime-stats` option is false by default. If true, then the **stats command** will provide real-time values when executed. Note that real-time calculations take a longer time depending on the claim size, spawner count etc. If this option is false, then **stats command** will provide the last updated/cached values from the leaderboard update. Cached values provide near instant results (very much faster) but are not the latest. If cached values cannot be found, then the plugin defaults to getting real-time stats. Do also note that setting this to false prevents the GUI from showing individual item/block breakdowns.
+The `use-realtime-stats` option is false by default. If true, then the **stats command** will provide real-time values when executed. Note that real-time calculations take a longer time depending on the claim size, spawner count etc. If this option is false, then **stats command** will provide the last calculated value from the cache. Cached values provide near instant results (very much faster) but are not the latest. If cached values cannot be found, then the plugin defaults to getting real-time stats. The `cache-duration` option specifies for how long calculation results should be stored in cache. If `use-realtime-stats` is set to true, then `cache-duration` can be ignored.
 
 For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` and `use-realtime-stats` to false may help slightly with performance.
 
