@@ -224,13 +224,20 @@ no-permission: '&cYou do not have the permission to run this command!'
 entity-not-exist: '&cThe name you entered does not exist!' # %entity%
 player-only-command: '&cThis command may only be executed by an in-game player!'
 unexpected-error: '&cAn unexpected error has occurred, please contact the plugin author.'
+log-started: '&aStarted log dump. This may take a while depending on your server size.'
+log-in-progress: '&cThere is already a log dump in progress, please try again later!'
+log-complete: '&aLog dump complete! You may find the latest output inside the plugin &bdumps &afolder!'
 
 # leaderboard/stats messages
 update-started: '&aStarted leaderboard update. This may take a while depending on the player-base size.'
 update-in-progress: '&cThe leaderboard update is currently in progress, please try again later.'
-update-complete: '&aThe leaderboard update is complete!'
+update-complete: '&aThe leaderboard update completed in &b%time% &aseconds!' #%time%
+update-interrupted: '&cThe leaderboard update was interrupted!'
 start-calculating-stats: '&aPlease give a few moments for calculating stats...'
 calculation-in-progress: '&cYour previous stats request is still in progress!'
+calculation-complete-realtime: '&aStats calculation completed in &b%time% &aseconds!' #%time%
+calculation-complete-cache: '&aA cached calculation from &b%time% &aseconds ago was found!' #%time%
+calculation-interrupted: '&cThe stats calculation was interrupted!'
 no-updated-leaderboard: '&cThere is no updated leaderboard yet!'
 survtop-sign-placed: '&aLeaderboard sign for rank %rank% has been placed!' #%rank%
 survtop-sign-broken: '&aLeaderboard sign for rank %rank% has been broken!' #%rank%
@@ -247,6 +254,7 @@ help-text: |
   &a/st update &b- manually trigger leaderboard update
   &a/st help &b- list available commands
   &a/st reload &b- reload the plugin
+  &a/st dump &b- dump logs for debugging
 
 # format for leaderboard sign message (line 1 and 2 are fixed, only line 3 and 4 are customizable)
 # supports the following placeholders:
