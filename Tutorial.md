@@ -193,6 +193,10 @@ The plugin comes with the following commands and their associated permission nod
   - Permission Node: survtop.reload
   - Description: reload the plugin
 
+- `/st dump`
+  - Permission Node: survtop.dump
+  - Description: dump logs for debugging
+
 Note that there are two additional permission nodes without commands, `survtop.sign.add` and `survtop.sign.remove` that gives a player permission to place or break leaderboard signs. These permissions are recommended to be for admins as well.
 
 # Leaderboard Signs Setup
