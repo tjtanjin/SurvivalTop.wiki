@@ -15,7 +15,7 @@ The important sections that users are strongly advised to look at during setup a
 
 The initial setup of the plugin is very simple. By default, all options in `config.yml` are disabled so the likelihood of the plugin not running on server start is practically 0. Simply **[download the JAR file from spigot](https://www.spigotmc.org/resources/survivaltop.96737/)**, drop it into your server and do a quick restart!
 
-# General Options
+# General Configurations
 
 General options are found at the very top of `config.yml` under the **General Configurations** section and the fields are as listed below:
 ```
@@ -35,7 +35,7 @@ The `calculation-mode` is set to 1 by default and it is recommended to keep it t
 
 For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false and `calculation-mode` to 2 may help slightly with performance.
 
-# Filter Options
+# Filter Configurations
 
 The two fields within **Filter Options**, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** i.e. entity = player.
 ```
@@ -47,7 +47,7 @@ The `filter-last-join` option is set to false by default and the value of `last-
 
 For example, to exclude players who have not logged in the past **30 days**, you will set `last-join-time` with a value of **2592000**. Adjust this value accordingly based on your preferences. If 30 days is too long, try 14 days! Note that checking of stats remain unaffected by this option and that if you have enable-group set to true, then this option will be completely ignored.
 
-# Group Options
+# Group Configurations
 
 Group Options can be found within the **Group Configurations** section. In particular, the following two fields are of our interest when managing group options:
 ```
@@ -68,7 +68,7 @@ The list of supported valid group types as of **version 2.3.0** are as listed be
 
 Once `enable-group` is set to true and a valid `group-type` is provided, SurvivalTop will now calculate wealth based on groups. In other words, the net worth of all players within a group will be summed up together to give the total net worth of a group that is shown in the stats or leaderboard.
 
-# Balance Options
+# Balance Configurations
 
 Balance option is a straightforward option to work with and is found under the **Balance Integration** section of `config.yml`. It contains only one field of interest:
 ```
@@ -76,7 +76,7 @@ include-bal: false
 ```
 By default, it is set to false. If set to true, it requires [Vault](https://www.spigotmc.org/resources/vault.34315/) as well as an economy plugin. Otherwise, this option will **refuse to work**.
 
-# Land Options
+# Land Configurations
 
 Land options look like a daunting section but the setup is actually very straightforward. The fields of our interest can be found under the **Land Claim Plugin Integration** section and are as listed below:
 ```
@@ -111,7 +111,7 @@ Values for `blocks`, `spawners` and `containers` are configured within their res
 
 The `max-land-height` and `min-hand-height` defaults to the heights used by your land claim plugin and minecraft version. It is recommended to keep this at default unless you have many large claims and are looking to improve update/calculation times. What this option does is that it overrides the default heights of your plugin and minecraft version and only considers blocks within your specified height in calculating wealth. For example, to only include blocks within Y-level 0 to 100, you would set `max-land-height` to **100** and `min-land-height` to **0**.
 
-# Inventory Options
+# Inventory Configurations
 
 Inventory option is straightforward to work with and is found under the **Inventory Integration** section of `config.yml`. It contains only one field of interest:
 ```
@@ -119,7 +119,15 @@ include-inventory: false
 ```
 By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.2.0**, only players who are **online** will have their inventories included in calculations.
 
-# Leaderboard Options
+# PAPI Configurations
+
+PAPI option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **Papi Configurations** section of `config.yml`. It contains only one field of interest:
+```
+include-inventory: false
+```
+By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.2.0**, only players who are **online** will have their inventories included in calculations.
+
+# Leaderboard Configurations
 
 The leaderboard fields are easy to understand and can be found within the **Leaderboard Configuration** section. They are as listed below:
 ```
