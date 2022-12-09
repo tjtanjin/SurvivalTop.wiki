@@ -123,6 +123,13 @@ The leaderboard fields are easy to understand and can be found within the **Lead
 update-interval: 3600
 update-on-start: false  
 minimum-wealth: 0
+total-leaderboard-positions: -1
+leaderboard-positions-per-page: 10
+use-hoverable-leaderboard: false
+commands-on-start:
+  - broadcast &aSurvivalTop leaderboard update has started!
+commands-on-end:
+  - broadcast &aSurvivalTop leaderboard update has been completed!
 ```
 By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option also defaults to false which means the leaderboard will not perform an initial update on server start. 
 
