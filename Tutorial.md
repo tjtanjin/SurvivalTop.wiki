@@ -107,7 +107,7 @@ The list of supported valid land types as of **version 2.3.0** are as listed bel
 
 `include-spawners` and `include-containers` are both very straightforward options. If both are set to false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take spawners and containers into account.
 
-Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default as shown above.
+Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml` which can be found in the `calculations` folder. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default as shown above.
 
 The `max-land-height` and `min-hand-height` defaults to the heights used by your land claim plugin and minecraft version. It is recommended to keep this at default unless you have many large claims and are looking to improve update/calculation times. What this option does is that it overrides the default heights of your plugin and minecraft version and only considers blocks within your specified height in calculating wealth. For example, to only include blocks within Y-level 0 to 100, you would set `max-land-height` to **100** and `min-land-height` to **0**.
 
@@ -117,15 +117,15 @@ Inventory option is straightforward to work with and is found under the **Invent
 ```
 include-inventory: false
 ```
-By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.2.0**, only players who are **online** will have their inventories included in calculations.
+By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml` which can be found in the `calculations` folder. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.2.0**, only players who are **online** will have their inventories included in calculations.
 
 # PAPI Configurations
 
-PAPI option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **Papi Configurations** section of `config.yml`. It contains only one field of interest:
+PAPI option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **PAPI Configurations** section of `config.yml`. It contains only one field of interest:
 ```
-include-inventory: false
+include-papi: false
 ```
-By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml`. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.2.0**, only players who are **online** will have their inventories included in calculations.
+By default, it is set to false. If set to true, papi values will be taken into account in the calculation of wealth. Values for papi are configured within `papi.yml` which is found in the `calculations` folder.
 
 # Leaderboard Configurations
 
