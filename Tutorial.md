@@ -125,7 +125,20 @@ PAPI option is an advanced configuration that allows users to include PAPI value
 ```
 include-papi: false
 ```
-By default, it is set to false. If set to true, papi values will be taken into account in the calculation of wealth. Values for papi are configured within `papi.yml` which is found in the `calculations` folder.
+By default, it is set to false. If set to true, papi values will be taken into account in the calculation of wealth. Values for papi are configured within `papi.yml` which is found in the `calculations` folder. Read on below to find out how to configure your papi placeholders.
+
+By default, an example placeholder is provided within `papi.yml` under the custom category `tax-paid`. It uses the placeholder provided by one of my other plugins (QuickTax) as shown below:
+```
+tax-paid:
+  - player;1.0;%qtax_player_total_paid%
+```
+You may create any amount of categories as you like, each with any number of papi placeholders you want. Note that for each placeholder, there are 3 important components to it (each separated by a semi-colon). For the example above, the 3 components would be `player`, `1.0` and `%qtax_player_total_paid%`. 
+
+The first component specifies the type of the placeholder. There are only 2 types, `player` and `group`. If groups are not enabled, then this value will always be `player`. On the other hand, if groups are enabled, then you will have to decide which type the placeholder value belongs to. For example, if your placeholder refers to a value belonging to the group as a whole, then the type will be `group`. On the other hand, if your placeholder value is retrieved from individual players within the group, then the type will have to be set as `player`. It may seem confusing at first so do try out both types if you are unsure.
+
+The second component is much more straightforward and serves as the multiplier. This allows you to adjust how much of the values should be added into your wealth calculation. For example, if only half of the paid tax amount should be factored into the wealth, then the multiplier would be `0.5`.
+
+Finally, the last component is simply the papi placeholder provided by the plugin of your interest. Note that you may use {name} to replace the name of your entity inside the placeholder.
 
 # Leaderboard Configurations
 
