@@ -40,13 +40,13 @@ The `cache-duration` option is only used for calculation modes 1 and 2 which inv
 
 # Filter Configurations
 
-The two fields within **Filter Options**, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** i.e. entity = player.
+The two fields within **Filter Options**, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** (i.e. entity = player).
 ```
 filter-last-join: false
 last-join-time: 2592000
 ```
 
-The `filter-last-join` option is set to false by default and the value of `last-join-time` is ignored. This option is targeted mostly at very old or large servers that may have thousands or even tens of thousands of player data, many of them who no longer play actively and so calculating wealth for them may not be as relevant. With that in mind, the option below serves as a filter to exclude players whose last join time exceeds the limit set below. The lower the value, the more players excluded which will allow you to save plenty of time in making a leaderboard update. In order to use this filter, make sure that `filter-last-join` is set to true and that the `last-join-time` limit is set **in seconds**. 
+The `filter-last-join` option is set to false by default and the value of `last-join-time` is ignored. This option is targeted mostly at very old or large servers that may have thousands or even tens of thousands of player data, many of them who no longer play actively and so calculating wealth for them may not be as relevant. With that in mind, setting `filter-last-join` to true will enable a filter to exclude players whose last join time exceeds the value set in `last-join-time` (in seconds). The lower the value, the more players excluded which will allow you to save plenty of time in making a leaderboard update.
 
 For example, to exclude players who have not logged in the past **30 days**, you will set `last-join-time` with a value of **2592000**. Adjust this value accordingly based on your preferences. If 30 days is too long, try 14 days! Note that checking of stats remain unaffected by this option and that if you have enable-group set to true, then this option will be completely ignored.
 
