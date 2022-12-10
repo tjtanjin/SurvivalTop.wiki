@@ -10,7 +10,7 @@ Now that we are clear on the above, there are 4 possible ways for calculating an
 
 Choices for including balance, land claims, inventory and PAPI are managed via the `include-bal`, `include-land`, `include-inventory` and `include-papi` options respectively. All these options can be found within the `config.yml` file in their corresponding sections.
 
-The important sections that users are strongly advised to look at during setup are [group configurations](#group-configurations), [balance configurations](#balance-configurations), [land configurations](#land-configurations), [inventory configurations](#inventory-configurations) and [PAPI configurations](#papi-configurations). You may also refer to [example setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups) that may aid your understanding in the configuration of the plugin.
+The important sections that users are strongly advised to look at during setup are [group configurations](#group-configurations), [balance configurations](#balance-configurations), [land configurations](#land-configurations), [inventory configurations](#inventory-configurations) and [PAPI configurations](#placeholderapi-configurations). You may also refer to [example setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups) that may aid your understanding in the configuration of the plugin.
 
 # Initial Setup
 
