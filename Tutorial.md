@@ -85,13 +85,13 @@ Land options look like a daunting section but the setup is actually very straigh
 ```
 include-land: false
 land-type: GriefPrevention
+max-land-height: default
+min-land-height: default
 include-spawners: false
 include-containers: false
 container-type:
   - CHEST
   - TRAPPED_CHEST
-max-land-height: default
-min-land-height: default
 ```
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the values of `land-type` and `container-type` are ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
@@ -110,7 +110,7 @@ The list of supported valid land types as of **version 2.3.0** are as listed bel
 
 `include-spawners` and `include-containers` are both very straightforward options. If both are set to false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take spawners and containers into account.
 
-Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml` which can be found in the `calculations` folder. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default as shown above.
+Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml` which can be found in the `calculations` folder. The list of supported materials (for blocks and containers) can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The list of supported entities (for spawners) can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default as shown above.
 
 The `max-land-height` and `min-hand-height` defaults to the heights used by your land claim plugin and minecraft version. It is recommended to keep this at default unless you have many large claims and are looking to improve update/calculation times. What this option does is that it overrides the default heights of your plugin and minecraft version and only considers blocks within your specified height in calculating wealth. For example, to only include blocks within Y-level 0 to 100, you would set `max-land-height` to **100** and `min-land-height` to **0**.
 
