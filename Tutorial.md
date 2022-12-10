@@ -125,7 +125,7 @@ tax-paid:
 ```
 You may create any amount of categories as you like, each with any number of PAPI placeholders you want (placeholders in same category will all be summed up). Note that for each placeholder, there are 3 important components to it (each separated by a semi-colon). From the example above, the 3 components would be `player`, `1.0` and `%qtax_player_total_paid%`. 
 
-The first component specifies the type of the placeholder. There are only 2 types, `player` and `group`. If groups are not enabled, then this value will always be `player`. On the other hand, if groups are enabled, then you will have to decide which type the placeholder value belongs to. For example, if your placeholder refers to a value belonging to the group as a whole, then the type will be `group`. On the other hand, if your placeholder value is retrieved from individual players within the group, then the type will have to be set as `player`. It may seem confusing at first so do try out both types if you are unsure.
+The first component specifies the type of the placeholder. There are only 2 types, `player` and `group`. If `enable-group` is set to false (i.e. entity = player), then this value will always be `player`. On the other hand, if groups are enabled, then you will have to decide which type the placeholder value belongs to. For example, if your placeholder refers to a value belonging to the group as a whole, then the type will be `group`. On the other hand, if your placeholder value is retrieved from individual players within the group, then the type will have to be set as `player`. It may seem confusing at first so do try out both types if you are unsure.
 
 The second component is much more straightforward and serves as the multiplier. This allows you to adjust how much of the values should be added into your wealth calculation. For example, if only half of the paid tax amount should be factored into the wealth, then the multiplier would be `0.5`.
 
@@ -171,10 +171,8 @@ The `total-leaderboard-positions` allows you to control how many players should 
 There is also an option `use-hoverable-leaderboard` that provides a breakdown of an entity's stats when players hover over them on the leaderboard. This is disabled by default but enabling it would be a good quality of improvement for your players!
 
 Finally, you may also use `commands-on-start` and `commands-on-end` to specify commands to run before and after a leaderboard update. In particular, `commands-on-end` provides 2 types of placeholders for you to access the entities on the leaderboard (maybe to reward them). The 2 types of placeholders are as such:
-```
 - %player-{number}%
 - %group-{number}%
-```
 
 Replace {number} above with the position of the entity on the leaderboard. For example, to reward the top player with $1000 (using essentials), the command would be:
 ```
