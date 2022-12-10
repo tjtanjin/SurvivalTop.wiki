@@ -133,13 +133,21 @@ The third and also last component is simply the PAPI placeholder provided by the
 
 After adding PAPI values into wealth calculations, you are likely to also want them to show up in user stats. Depending on whether you have GUI stats enabled, the stats will either be shown in the chat or in the GUI:
 
-Adding to chat:
-Adding to chat is extremely simple. Once you have your PAPI category setup properly, you can simply use the category name as the placeholder in your stats. For example, the category tax-paid will have the placeholder %tax-paid%. Simply adding this under entity-stats in your language file will allow the value for tax-paid to show up. An example built on top of the default template is as shown below (in the last line):
+Adding to chat is extremely simple. Once you have your PAPI category setup properly, you can simply use the category name as the placeholder in your stats. For example, the category `tax-paid` will have the placeholder `%tax-paid%`. Simply adding this under `entity-stats` in your language file will allow the value for tax-paid to show up. An example built on top of the default template is as shown below (in the last line):
+```
+entity-stats: |
+  &b----- &6%entity%'s Wealth &b-----
+  &aTotal Wealth: &b%total-wealth%
+  &aBalance Wealth: &b%balance-wealth%
+  &aLand Wealth: &b%land-wealth%
+  &aBlock Wealth: &b%block-wealth%
+  &aSpawner Wealth: &b%spawner-wealth%
+  &aContainer Wealth: &b%container-wealth%
+  &aInventory Wealth: &b%inventory-wealth%
+  &aTax Paid Wealth: &b%tax-paid%
+```
 
-Adding to GUI:
-Adding to GUI is also not much more complicated. The instructions here applies to both item info and stats menu (in case you want to add your PAPI category to both). More specifically, to add to the stats GUI, you would open up the stats.yml file and under main-buttons, add a new button with the key being the name of your PAPI category. For example, to add the tax-paid category into your stats GUI, the new entry would look as such:
-
-The overall layout built on top of the default menu will then look like the following: 
+For adding to GUI, refer to the [GUI Customisation Section]().
 
 # Leaderboard Configurations
 
@@ -304,6 +312,17 @@ For the subpages, we have the following settings:
 - sub-page-background
 
 The `title`, `size`, `buttons` and `background` settings above are similar to their counterpart settings for the main page. However, for the subpages, the buttons are for returning to main menu or navigating the pages. There is also a unique setting here with no counterpart on the main page, that is `sub-page-items`. Within this, you will find a list of fields which are `name`, `lore` and `slots`. These are also self-explanatory fields for setting the positions and details of the items in subpages that are set in `blocks.yml`, `spawners.yml`, `containers.yml` and `inventories.yml`.
+
+Finally, it is also possible to add your own buttons (although unclickable) for the PAPI values that you have included in your wealth calculations. Adding to GUI is slightly more complicated than adding to chat but is still relatively straightforward. Note that the instructions here applies to both item info and stats menu (in case you want to add your PAPI category to both). More specifically, to add to the stats GUI, you would open up the `stats.yml` file and under `main-page-buttons`, add a new button with the key being the name of your PAPI category. For example, to add the `tax-paid` category into your stats GUI, the new entry would look as such:
+```
+tax-paid:
+    slot: 17
+    name: "&bTax Paid Wealth"
+    lore:
+      - "&eValue: &a%value%"
+    material: GOLD_INGOT
+    enchanted: false
+```
 
 # PAPI Placeholders
 
