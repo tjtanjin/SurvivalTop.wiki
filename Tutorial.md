@@ -324,6 +324,8 @@ tax-paid:
     enchanted: false
 ```
 
+Ensure that the key used here is exactly the same as your PAPI category in order for the values to show up correctly in your GUI!
+
 # PAPI Placeholders
 
 The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
