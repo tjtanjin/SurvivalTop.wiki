@@ -150,11 +150,13 @@ commands-on-end:
 ```
 By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option also defaults to false which means the leaderboard will not perform an initial update on server start. 
 
+For users who wish to set a threshold for entities to appear on the leaderboard, the `minimum-wealth` option allows you to set a minimum wealth that an entity must have before they are included (defaults to 0).
+
 The `filter-last-join` option is set to false by default and the value of `last-join-time` is ignored. This option is targeted mostly at very old or large servers that may have thousands or even tens of thousands of player data, many of them who no longer play actively and so calculating wealth for them may not be as relevant. With that in mind, setting `filter-last-join` to true will enable a filter to exclude players whose last join time exceeds the value set in `last-join-time` (in seconds). The lower the value, the more players excluded which will allow you to save plenty of time in making a leaderboard update.
 
 For example, to exclude players who have not logged in the past **30 days**, you will set `last-join-time` with a value of **2592000**. Adjust this value accordingly based on your preferences. If 30 days is too long, try 14 days! Note that checking of stats remain unaffected by this option and that if you have enable-group set to true, then this option will be completely ignored.
 
-For users who wish to set a threshold for entities to appear on the leaderboard, the `minimum-wealth` option allows you to set a minimum wealth that an entity must have before they are included. The `total-leaderboard-positions` allows you to control how many players should be shown on the leaderboard while the `leaderboard-positions-per-page` lets you specify the number of entities that should be shown on each page.
+The `total-leaderboard-positions` allows you to control how many players should be shown on the leaderboard while the `leaderboard-positions-per-page` lets you specify the number of entities that should be shown on each page.
 
 There is also an option `use-hoverable-leaderboard` that provides a breakdown of an entity's stats when players hover over them on the leaderboard. This is disabled by default but enabling it would be a good quality of improvement for your players!
 
