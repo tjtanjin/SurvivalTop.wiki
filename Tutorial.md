@@ -279,7 +279,7 @@ The plugin comes with the following permissions and their associated commands/ac
 -   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
 -   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
 
-# PlaceholderAPI Support
+# PAPI Placeholders
 
 The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
 
