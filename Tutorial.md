@@ -133,7 +133,7 @@ Finally, the last component is simply the papi placeholder provided by the plugi
 
 # Leaderboard Configurations
 
-The leaderboard fields are easy to understand and can be found within the **Leaderboard Configuration** section. They are as listed below:
+The leaderboard section comes with extensive options (that look daunting at first but are actually very easy to understand) and can be found within the **Leaderboard Configuration** section. They are as listed below:
 ```
 update-interval: 3600
 update-on-start: false  
