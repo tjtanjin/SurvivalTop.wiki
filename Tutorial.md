@@ -36,7 +36,7 @@ The `calculation-mode` is set to 1 by default and it is recommended to keep it t
 
 For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false and `calculation-mode` to 2 may help with server performance.
 
-The `cache-duration` option is only used for calculation modes 1 and 2 which involves cache. Calculation mode 0 does all calculations in real-time so this option will be ignored.
+The `cache-duration` option is only used for calculation modes 1 and 2 which involves the use of cache. By default, cache expires after 1 hour (3600 seconds) although this value can be adjusted to your preferences. Note that calculation mode 0 does all calculations in real-time so this option will be ignored.
 
 # Filter Configurations
 
