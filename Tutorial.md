@@ -283,6 +283,28 @@ The plugin comes with the following permissions and their associated commands/ac
 -   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
 -   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
 
+# GUI Customisation
+
+All GUI menus found in the plugin are completely customisable. There are 2 types of GUI (1 for item info and 1 for stats) and each of them comes with a main page and several subpages. The settings for the GUI may be found inside their respective `info.yml` and `stats.yml` file contained inside the `menu` folder. Both files share a similar configuration structure and comments have been written above each setting to guide users (the approach for customising both GUI are the same). You will find the following settings for customizing the main page:
+- main-page-title
+- main-page-size
+- main-page-buttons
+- main-page-background
+
+As the `main-page-title` setting imply, this is used to set the title of the main page. Naturally, `main-page-size` decides the size of the menu. Note that sizes have to be in multiples of 9 (other values will be rounded up to the nearest multiple). Under `main-page-buttons`, settings for the buttons that appear on the main page are set. However, only block, spawner, container and inventory buttons are clickable (i.e. able to access subpages) since these come with more detailed breakdowns while others do not. Within each button, you will also find a list of fields which are `slot`, `name`, `lore`, `material` and `enchanted`. These are self-explanatory fields for setting the position and details of the items to use for the buttons. Finally, `main-page-background` is used to set the slot and material to use for the main page background.
+
+For the subpages, we have the following settings:
+- sub-page-block-title
+- sub-page-spawner-title
+- sub-page-container-title
+- sub-page-inventory-title
+- sub-page-size
+- sub-page-buttons
+- sub-page-items
+- sub-page-background
+
+The `title`, `size`, `buttons` and `background` settings above are similar to their counterpart settings for the main page. However, for the subpages, the buttons are for returning to main menu or navigating the pages. There is also a unique setting here with no counterpart on the main page, that is `sub-page-items`. Within this, you will find a list of fields which are `name`, `lore` and `slots`. These are also self-explanatory fields for setting the positions and details of the items in subpages that are set in `blocks.yml`, `spawners.yml`, `containers.yml` and `inventories.yml`.
+
 # PAPI Placeholders
 
 The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
