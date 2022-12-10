@@ -27,7 +27,7 @@ cache-duration: 3600
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
-The `use-gui-stats` option defaults to false and stats are shown in the chat. To show entity stats in a GUI instead, set this option to true. Note that the use of GUI may incur a slightly longer time for calculations and leaderboard updates.
+The `use-gui-stats` option defaults to false and stats are shown in the chat. To show entity stats in a GUI instead, set this option to true. Note that the use of GUI may incur a slightly longer time for calculations and leaderboard updates. In addition, the `survtop.gui.details.self` and `survtop.gui.details.others` permission nodes are also used to decide which players can click into subpages to view detailed breakdowns on the GUI. More information can be found in the section on [Commands & Permissions](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Tutorial#commands--permissions).
 
 The `calculation-mode` is set to 1 by default and it is recommended to keep it that way. There are a total of 3 calculation modes as described below:
 - 0: Adopts a greedy approach, calculates everything in real-time and will never use the cached results. Most heavy impact on performance.
