@@ -108,11 +108,11 @@ The list of supported valid land types as of **version 2.3.0** are as listed bel
 - [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/)
 - [SaberFactions](https://www.spigotmc.org/resources/saberfactions-1-8-1-19-x-discord-saber-pw-the-complete-factions-solution.69771/)
 
+The two options `max-land-height` and `min-hand-height` defaults to the heights used by your land claim plugin and minecraft version. It is recommended to keep this at default unless you have many large claims and are looking to improve update/calculation times. What this option does is that it overrides the default heights of your plugin and minecraft version and only considers blocks within your specified height in calculating wealth. For example, to only include blocks within Y-level 0 to 100, you would set `max-land-height` to **100** and `min-land-height` to **0**.
+
 `include-spawners` and `include-containers` are both very straightforward options. If both are set to false, then the land wealth calculation would simply only take into account blocks in the claim. On the other hand, if `include-spawners` and `include-containers` are set to true, then land wealth calculations will also take spawners and containers into account.
 
 Values for `blocks`, `spawners` and `containers` are configured within their respective files `blocks.yml`, `spawners.yml` and `containers.yml` which can be found in the `calculations` folder. The list of supported materials (for blocks and containers) can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The list of supported entities (for spawners) can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). As of version **2.2.0**, container types are now customizable and users can choose the kind of containers they wish to include. This is done by setting a list of containers within the `container-type` option which already has `CHEST` and `TRAPPED_CHEST` set by default as shown above.
-
-The `max-land-height` and `min-hand-height` defaults to the heights used by your land claim plugin and minecraft version. It is recommended to keep this at default unless you have many large claims and are looking to improve update/calculation times. What this option does is that it overrides the default heights of your plugin and minecraft version and only considers blocks within your specified height in calculating wealth. For example, to only include blocks within Y-level 0 to 100, you would set `max-land-height` to **100** and `min-land-height` to **0**.
 
 # Inventory Configurations
 
