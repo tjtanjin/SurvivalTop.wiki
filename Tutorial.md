@@ -116,7 +116,7 @@ Values for `blocks`, `spawners` and `containers` are configured within their res
 
 # Inventory Configurations
 
-Inventory option is straightforward to work with and is found under the **Inventory Integration** section of `config.yml`. It contains only one field of interest:
+Inventory option is straightforward to work with and is found under the **Inventory Configurations** section of `config.yml`. It contains only one field of interest:
 ```
 include-inventory: false
 ```
@@ -124,7 +124,7 @@ By default, it is set to false. If set to true, player inventories will be taken
 
 # PlaceholderAPI Configurations
 
-PlaceholderAPI (PAPI) option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **PAPI Configurations** section of `config.yml`. It contains only one field of interest:
+PlaceholderAPI (PAPI) option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **PlaceholderAPI Configurations** section of `config.yml`. It contains only one field of interest:
 ```
 include-papi: false
 ```
