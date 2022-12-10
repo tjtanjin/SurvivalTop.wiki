@@ -147,7 +147,7 @@ entity-stats: |
   &aTax Paid Wealth: &b%tax-paid%
 ```
 
-For adding to GUI, refer to the [GUI Customisation Section]().
+For adding to GUI, refer to the [GUI Customisation Section](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Tutorial#gui-customisation).
 
 # Leaderboard Configurations
 
