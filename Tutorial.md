@@ -2,12 +2,13 @@
 
 Before we go into the setup, here's a quick overview to understand the structure of the plugin. Firstly, as of **version 2.0.0** the term `entity` is used widely throughout the entire plugin. Entity refers to either a player or a group and this is dependent on the `enable-group` option within the `config.yml` file. For the sake of clarity, entity refers to a player if `enable-group` is set to false. Otherwise, entity refers to a group if `enable-group` is set to true.
 
-Now that we are clear on the above, there are three primary ways for calculating an entity's net worth:
+Now that we are clear on the above, there are 4 possible ways for calculating an entity's net worth:
 1) Balance
 2) Land Claims
 3) Inventory
+4) PlaceholderAPI (PAPI)
 
-The choice to include balance, land claims and inventory is managed via the `include-bal`, `include-land` and `include-inventory` options respectively. All these options can be found within the `config.yml` file.
+Choices for including balance, land claims, inventory and PAPI are managed via the `include-bal`, `include-land`, `include-inventory` and `include-papi` options respectively. All these options can be found within the `config.yml` file.
 
 The important sections that users are strongly advised to look at during setup are [group options](#group-options), [balance options](#balance-options), [land options](#land-options) and [inventory options](#inventory-options). You may also refer to [example setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups) that may aid your understanding in the configuration of the plugin.
 
