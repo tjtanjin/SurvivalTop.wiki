@@ -10,7 +10,7 @@ Now that we are clear on the above, there are 4 possible ways for calculating an
 
 Choices for including balance, land claims, inventory and PAPI are managed via the `include-bal`, `include-land`, `include-inventory` and `include-papi` options respectively. All these options can be found within the `config.yml` file in their corresponding sections.
 
-The important sections that users are strongly advised to look at during setup are [group configurations](#group-configurations), [balance configurations](#balance-configurations), [land configurations](#land-configurations), [inventory configurations](#inventory-configurations) and [PAPI configurations](#placeholderapi-configurations). You may also refer to [example setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups) that may aid your understanding in the configuration of the plugin.
+The important sections that users are strongly advised to look at during setup are [Group Configurations](#group-configurations), [Balance Configurations](#balance-configurations), [Land Configurations](#land-configurations), [Inventory Configurations](#inventory-configurations) and [PlaceholderAPI Configurations](#placeholderapi-configurations). You may also refer to [example setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups) that may aid your understanding in the configuration of the plugin.
 
 # Initial Setup
 
@@ -122,9 +122,9 @@ include-inventory: false
 ```
 By default, it is set to false. If set to true, player inventories will be taken into account in the calculation of wealth. Values for items in inventories are configured within `inventories.yml` which can be found in the `calculations` folder. The list of supported materials can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Note that as of **version 2.2.0**, only players who are **online** will have their inventories included in calculations.
 
-# PAPI Configurations
+# PlaceholderAPI Configurations
 
-PAPI option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **PAPI Configurations** section of `config.yml`. It contains only one field of interest:
+PlaceholderAPI (PAPI) option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **PAPI Configurations** section of `config.yml`. It contains only one field of interest:
 ```
 include-papi: false
 ```
