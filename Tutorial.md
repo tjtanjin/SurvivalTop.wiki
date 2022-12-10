@@ -23,18 +23,18 @@ General options are found at the very top of `config.yml` under the **General Co
 lang-file: en.yml
 use-gui-stats: false
 calculation-mode: 1
-cache-duration: 1800
+cache-duration: 3600
 ```
 The plugin comes default with the English language. However, you can easily create a file in another language, drop it within the `lang` folder of the plugin and then update the `lang-file` field above in your `config.yml` to use the new file.
 
-The `use-gui-stats` option defaults to false and stats are shown in the chat. To show entity stats in a GUI instead, set this option to true although it may take a slightly longer time for calculations and leaderboard updates.
+The `use-gui-stats` option defaults to false and stats are shown in the chat. To show entity stats in a GUI instead, set this option to true. Note that the use of GUI may incur a slightly longer time for calculations and leaderboard updates.
 
 The `calculation-mode` is set to 1 by default and it is recommended to keep it that way. There are a total of 3 calculation modes as described below:
 - 0: Adopts a greedy approach, calculates everything in real-time and will never use the cached results. Most heavy impact on performance.
-- 1: Adopts a balanced approach, calculates stats in real-time only if cached results cannot be found.
-- 2: Adopts a conservative approach, calculations are done only during leaderboard updates and players will only be able to retrieve cached results.
+- 1: Adopts a balanced approach, calculates stats in real-time only if cached results cannot be found. Optimized performance.
+- 2: Adopts a conservative approach, calculations are done only during leaderboard updates and players will only be able to retrieve cached results. Best Performance.
 
-For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false and `calculation-mode` to 2 may help slightly with performance.
+For small servers without the computing resources or enormous servers that are very worried about lags, setting `use-gui-stats` to false and `calculation-mode` to 2 may help with server performance.
 
 # Filter Configurations
 
