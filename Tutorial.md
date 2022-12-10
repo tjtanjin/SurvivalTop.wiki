@@ -112,24 +112,34 @@ By default, it is set to false. If set to true, player inventories will be taken
 
 # PlaceholderAPI Configurations
 
-PlaceholderAPI (PAPI) option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. The option to enable this can be found under the **PlaceholderAPI Configurations** section of `config.yml`. It contains only one field of interest:
+PlaceholderAPI (PAPI) option is an advanced configuration that allows users to include PAPI values from other plugins in wealth calculation. Due to the great amount of customisation that this section brings about, do prepare for a lengthy read! The option to enable this can be found under the **PlaceholderAPI Configurations** section of `config.yml`. It contains only one field of interest:
 ```
 include-papi: false
 ```
-By default, it is set to false. If set to true, papi values (from other plugins) will be taken into account in the calculation of wealth. Values for papi are configured within `papi.yml` which is found in the `calculations` folder. Read on below to find out how to configure `papi.yml`.
+By default, it is set to false. If set to true, PAPI values (from other plugins) will be taken into account in the calculation of wealth. Values for PAPI are configured within `papi.yml` which is found in the `calculations` folder. Read on below to find out how to configure `papi.yml`.
 
 By default, an example placeholder is provided within `papi.yml` under the custom category `tax-paid`. It uses the placeholder provided by one of my other plugins (QuickTax) as shown below:
 ```
 tax-paid:
   - player;1.0;%qtax_player_total_paid%
 ```
-You may create any amount of categories as you like, each with any number of papi placeholders you want (placeholders in same category will all be summed up). Note that for each placeholder, there are 3 important components to it (each separated by a semi-colon). From the example above, the 3 components would be `player`, `1.0` and `%qtax_player_total_paid%`. 
+You may create any amount of categories as you like, each with any number of PAPI placeholders you want (placeholders in same category will all be summed up). Note that for each placeholder, there are 3 important components to it (each separated by a semi-colon). From the example above, the 3 components would be `player`, `1.0` and `%qtax_player_total_paid%`. 
 
 The first component specifies the type of the placeholder. There are only 2 types, `player` and `group`. If groups are not enabled, then this value will always be `player`. On the other hand, if groups are enabled, then you will have to decide which type the placeholder value belongs to. For example, if your placeholder refers to a value belonging to the group as a whole, then the type will be `group`. On the other hand, if your placeholder value is retrieved from individual players within the group, then the type will have to be set as `player`. It may seem confusing at first so do try out both types if you are unsure.
 
 The second component is much more straightforward and serves as the multiplier. This allows you to adjust how much of the values should be added into your wealth calculation. For example, if only half of the paid tax amount should be factored into the wealth, then the multiplier would be `0.5`.
 
-Finally, the last component is simply the papi placeholder provided by the plugin of your interest. Note that you may use {name} to replace the name of your entity inside the placeholder.
+The third and also last component is simply the PAPI placeholder provided by the plugin of your interest. Note that you may use {name} to replace the name of your entity inside the placeholder.
+
+After adding PAPI values into wealth calculations, you are likely to also want them to show up in user stats. Depending on whether you have GUI stats enabled, the stats will either be shown in the chat or in the GUI:
+
+Adding to chat:
+Adding to chat is extremely simple. Once you have your PAPI category setup properly, you can simply use the category name as the placeholder in your stats. For example, the category tax-paid will have the placeholder %tax-paid%. Simply adding this under entity-stats in your language file will allow the value for tax-paid to show up. An example built on top of the default template is as shown below (in the last line):
+
+Adding to GUI:
+Adding to GUI is also not much more complicated. The instructions here applies to both item info and stats menu (in case you want to add your PAPI category to both). More specifically, to add to the stats GUI, you would open up the stats.yml file and under main-buttons, add a new button with the key being the name of your PAPI category. For example, to add the tax-paid category into your stats GUI, the new entry would look as such:
+
+The overall layout built on top of the default menu will then look like the following: 
 
 # Leaderboard Configurations
 
