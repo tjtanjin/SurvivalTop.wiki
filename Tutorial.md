@@ -281,7 +281,7 @@ The plugin comes with the following permissions and their associated commands/ac
 
 # PAPI Placeholders
 
-The plugin also provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
+The plugin also provides its own [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) support. Note that {} brackets indicate variable names e.g. {position} represents leaderboard position and {name} represents entity name  
 
 You may find **leaderboard placeholders** below.  
 - `%survtop_top_name_{position}%`: name of entity at specified leaderboard position, default is "None"
