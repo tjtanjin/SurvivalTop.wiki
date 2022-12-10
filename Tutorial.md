@@ -207,11 +207,11 @@ The `town-block-size` option is specific for [Towny Advanced](https://www.spigot
 
 # Commands & Permissions
 
-The plugin comes with the following commands and their associated permission nodes:
+The plugin comes with the following permissions and their associated commands/actions:
 
-**Commands Recommended for Players:**
-- `/st help`
-  - Permission Node: survtop.help
+**Permission Nodes Recommended for Players:**
+- `survtop.help`
+  - Command: /st help
   - Description: list all commands
   
 - `/st stats`
