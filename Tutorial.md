@@ -181,7 +181,7 @@ Replace {number} above with the position of the entity on the leaderboard. For e
 
 Note that if you have groups enabled, %player-1% will refer to all players belonging to the group that is first in position. In addition, you will also have access to the `%group-{number}%` placeholder which gives you the name of the group. 
 
-# Storage Options
+# Storage Configurations
 
 Storage is optional for the functionality of this plugin and for the majority of the users, it is likely that this will be disabled. There is little reason to store the leaderboard unless for example, you have your own website that you wish to show the leaderboard on as well (in which case, storing it in MySQL and pulling the information from it is a viable use case).
 
@@ -204,7 +204,7 @@ By default, `storage-type` is set to None and you can ignore this entire section
 
 The remaining options of this section are only relevant if you are using MySQL and knowledge of these options are assumed if you choose to use this option.
 
-# Miscellaneous Options
+# Miscellaneous Configurations
 
 The field below is classified as a miscellaneous option since it is irrelevant for most users.
 ```
