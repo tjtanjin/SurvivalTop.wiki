@@ -214,36 +214,50 @@ The plugin comes with the following permissions and their associated commands/ac
   - Command: /st help
   - Description: list all commands
   
-- `/st stats`
-  - Permission Node: survtop.stats.self
+- `survtop.stats.self`
+  - Command: /st stats
   - Description: view your own wealth stats
 
-- `/st top`
-  - Permission Node: survtop.top
+- `survtop.gui.details.self`
+  - Command: None
+  - Description: allow viewing of block/spawner/container/inventory breakdown in GUI for self
+
+- `survtop.top`
+  - Command: /st top
   - Description: view wealth leaderboard
 
-- `/st iteminfo`
-  - Permission Node: survtop.iteminfo
+- `survtop.iteminfo`
+  - Command: /st iteminfo
   - Description: view balance, block, spawner, container and inventory item values info
 
-**Commands Recommended for Admins:**
-- `/st stats <name>`
-  - Permission Node: survtop.stats.others
+**Permission Nodes Recommended for Admins:**
+- `survtop.stats.others`
+  - Command: /st stats <name>
   - Description: view wealth stats of others
+
+- `survtop.gui.details.others`
+  - Command: None
+  - Description: allow viewing of block/spawner/container/inventory breakdown in GUI for others
   
-- `/st update`
-  - Permission Node: survtop.update
+- `survtop.update`
+  - Command: /st update
   - Description: trigger an update for the leaderboard
 
-- `/st reload`
-  - Permission Node: survtop.reload
-  - Description: reload the plugin
+- `survtop.reload`
+  - Command: /st reload
+  - Description: reload the plugin (existing calculations will be terminated)
 
-- `/st dump`
-  - Permission Node: survtop.dump
+- `survtop.dump`
+  - Command: /st dump
   - Description: dump logs for debugging
 
-Note that there are two additional permission nodes without commands, `survtop.sign.add` and `survtop.sign.remove` that gives a player permission to place or break leaderboard signs. These permissions are recommended to be for admins as well.
+- `survtop.sign.add`
+  - Command: None
+  - Description: allow adding of leaderboard signs
+
+- `survtop.sign.remove`
+  - Command: None
+  - Description: allow removing of leaderboard signs
 
 # Leaderboard Signs Setup
 
