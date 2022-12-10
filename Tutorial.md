@@ -40,7 +40,7 @@ The `cache-duration` option is only used for calculation modes 1 and 2 which inv
 
 # Filter Configurations
 
-The two fields within **Filter Options**, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** (i.e. entity = player).
+The two fields within **Filter Configurations**, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** (i.e. entity = player).
 ```
 filter-last-join: false
 last-join-time: 2592000
@@ -73,7 +73,7 @@ Once `enable-group` is set to true and a valid `group-type` is provided, Surviva
 
 # Balance Configurations
 
-Balance option is a straightforward option to work with and is found under the **Balance Integration** section of `config.yml`. It contains only one field of interest:
+Balance option is a straightforward option to work with and is found under the **Balance Configurations** section of `config.yml`. It contains only one field of interest:
 ```
 include-bal: false
 ```
@@ -81,7 +81,7 @@ By default, it is set to false. If set to true, it requires [Vault](https://www.
 
 # Land Configurations
 
-Land options look like a daunting section but the setup is actually very straightforward. The fields of our interest can be found under the **Land Claim Plugin Integration** section and are as listed below:
+Land options look like a daunting section but the setup is actually very straightforward. The fields of our interest can be found under the **Land Configurations** section and are as listed below:
 ```
 include-land: false
 land-type: GriefPrevention
