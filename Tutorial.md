@@ -38,18 +38,6 @@ For small servers without the computing resources or enormous servers that are v
 
 The `cache-duration` option is only used for calculation modes 1 and 2 which involves the use of cache. By default, cache expires after 1 hour (3600 seconds) although this value can be adjusted to your preferences. Note that calculation mode 0 does all calculations in real-time so this option will be ignored.
 
-# Filter Configurations
-
-The two fields within **Filter Configurations**, `filter-last-join` and `last-join-time` are only used when `enable-group` is set to **false** (i.e. entity = player).
-```
-filter-last-join: false
-last-join-time: 2592000
-```
-
-The `filter-last-join` option is set to false by default and the value of `last-join-time` is ignored. This option is targeted mostly at very old or large servers that may have thousands or even tens of thousands of player data, many of them who no longer play actively and so calculating wealth for them may not be as relevant. With that in mind, setting `filter-last-join` to true will enable a filter to exclude players whose last join time exceeds the value set in `last-join-time` (in seconds). The lower the value, the more players excluded which will allow you to save plenty of time in making a leaderboard update.
-
-For example, to exclude players who have not logged in the past **30 days**, you will set `last-join-time` with a value of **2592000**. Adjust this value accordingly based on your preferences. If 30 days is too long, try 14 days! Note that checking of stats remain unaffected by this option and that if you have enable-group set to true, then this option will be completely ignored.
-
 # Group Configurations
 
 Group Options can be found within the **Group Configurations** section. In particular, the following two fields are of our interest when managing group options:
@@ -150,6 +138,8 @@ The leaderboard fields are easy to understand and can be found within the **Lead
 update-interval: 3600
 update-on-start: false  
 minimum-wealth: 0
+filter-last-join: false
+last-join-time: 2592000
 total-leaderboard-positions: -1
 leaderboard-positions-per-page: 10
 use-hoverable-leaderboard: false
@@ -159,6 +149,10 @@ commands-on-end:
   - broadcast &aSurvivalTop leaderboard update has been completed!
 ```
 By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option also defaults to false which means the leaderboard will not perform an initial update on server start. 
+
+The `filter-last-join` option is set to false by default and the value of `last-join-time` is ignored. This option is targeted mostly at very old or large servers that may have thousands or even tens of thousands of player data, many of them who no longer play actively and so calculating wealth for them may not be as relevant. With that in mind, setting `filter-last-join` to true will enable a filter to exclude players whose last join time exceeds the value set in `last-join-time` (in seconds). The lower the value, the more players excluded which will allow you to save plenty of time in making a leaderboard update.
+
+For example, to exclude players who have not logged in the past **30 days**, you will set `last-join-time` with a value of **2592000**. Adjust this value accordingly based on your preferences. If 30 days is too long, try 14 days! Note that checking of stats remain unaffected by this option and that if you have enable-group set to true, then this option will be completely ignored.
 
 For users who wish to set a threshold for entities to appear on the leaderboard, the `minimum-wealth` option allows you to set a minimum wealth that an entity must have before they are included. The `total-leaderboard-positions` allows you to control how many players should be shown on the leaderboard while the `leaderboard-positions-per-page` lets you specify the number of entities that should be shown on each page.
 
