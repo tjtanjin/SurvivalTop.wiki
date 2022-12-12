@@ -160,7 +160,7 @@ filter-last-join: false
 last-join-time: 2592000
 total-leaderboard-positions: -1
 leaderboard-positions-per-page: 10
-use-hoverable-leaderboard: false
+use-interactive-leaderboard: false
 commands-on-start:
   - broadcast &aSurvivalTop leaderboard update has started!
 commands-on-end:
@@ -176,7 +176,7 @@ For example, to exclude players who have not logged in the past **30 days**, you
 
 The `total-leaderboard-positions` allows you to control how many players should be shown on the leaderboard while the `leaderboard-positions-per-page` lets you specify the number of entities that should be shown on each page.
 
-There is also an option `use-hoverable-leaderboard` that provides a breakdown of an entity's stats when players hover over them on the leaderboard. This is disabled by default but enabling it would be a good quality of improvement for your players!
+There is also an option `use-interactive-leaderboard` that provides a breakdown of an entity's stats when players hover over them on the leaderboard. If `use-gui-stats` is set to true, players can even click entities on the leaderboard to open their GUI stats! This is disabled by default but enabling it would be a good quality of improvement for your players!
 
 Finally, you may also use `commands-on-start` and `commands-on-end` to specify commands to run before and after a leaderboard update. In particular, `commands-on-end` provides 2 types of placeholders for you to access the entities on the leaderboard (maybe to reward them). The 2 types of placeholders are as such:
 - %player-{number}%
