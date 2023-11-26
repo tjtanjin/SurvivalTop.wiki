@@ -5,7 +5,7 @@
 Additionally, it integrates with a wide variety of land claim plugins, group plugins as well as spawner plugins such as RoseStacker. Equipped with many customizable options (e.g. including inventory and balances), the plugin is extremely versatile in allowing for many different possible combinations of wealth leaderboards.
 
 # Support
-Before reaching out for support, users are advised to look through the **[Tutorial section](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Tutorial)**, **[Default Configurations section](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Default-Configurations)** and **[Example Setups](https://github.com/TavernCraft-Devs/SurvivalTop/wiki/Example-Setups)** to ensure that they have done the setup correctly. Should one require further assistance, support is primarily provided on **[discord](https://discord.com/invite/X8VSdZvBQY)**. Alternatively, you may also create a github issue although there may be a longer delay in getting a response on github.
+Before reaching out for support, users are advised to look through the **[Tutorial section](https://github.com/tjtanjin/SurvivalTop/wiki/Tutorial)**, **[Default Configurations section](https://github.com/tjtanjin/SurvivalTop/wiki/Default-Configurations)** and **[Example Setups](https://github.com/tjtanjin/SurvivalTop/wiki/Example-Setups)** to ensure that they have done the setup correctly. Should one require further assistance, support is primarily provided on **[discord](https://discord.com/invite/X8VSdZvBQY)**. Alternatively, you may also create a github issue although there may be a longer delay in getting a response on github.
 
 # Contribution
 
