@@ -241,6 +241,16 @@ DIRT: 2
 GRASS_BLOCK: 5
 ```
 
+# papi.yml
+```
+# default example is shown for a papi placeholder provided by QuickTax plugin
+# you may also use {name} for entity names in your placeholders
+# for detailed guide on setting up papi placeholders in calculation of wealth, check out our wiki:
+# https://github.com/tjtanjin/SurvivalTop/wiki/Tutorial#papi-configurations
+tax-paid:
+  - player;1.0;%qtax_player_total_paid%
+```
+
 # en.yml
 ```
 # plugin prefix
