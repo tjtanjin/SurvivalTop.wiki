@@ -1,5 +1,9 @@
 # Introduction
 
+<p align="center">
+  <img width=300 src="https://i.imgur.com/nw8EwNU.png" />
+</p>
+
 **SurvivalTop** is a plugin aimed at providing server owners with the flexibility of determining a player's net worth. The plugin is non-intrusive and does not seek to modify any aspects of the gameplay apart from providing the means for ranking players based on their net worth. 
 
 Additionally, it integrates with a wide variety of land claim plugins, group plugins as well as spawner plugins such as RoseStacker. Equipped with many customizable options (e.g. including inventory and balances), the plugin is extremely versatile in allowing for many different possible combinations of wealth leaderboards.
