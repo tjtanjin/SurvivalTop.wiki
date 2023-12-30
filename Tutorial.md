@@ -291,6 +291,14 @@ The plugin comes with the following permissions and their associated commands/ac
 -   Player heads are optional and should you wish to include them, you may place  **any player head**  **one block directly above the sign**  or  **one block above the block on which the wall sign is being placed on**.
 -   The leaderboard signs and heads will then automatically update themselves on every leaderboard update.
 
+# Hex Color Codes
+As of version **3.1.0**, the plugin also supports hex color codes in messages. An example usage for red (#ff0000) color in the reload message is as shown below:
+- '#ff0000SurvivalTop has been reloaded!'
+
+Note that since `#` is now identified as a special character for hex color code, you will need to escape it with `\#` if you want to use `#` in your string without it being interpreted as a color code.
+
+Normal minecraft color codes (e.g. `'&c'`) is still supported!
+
 # GUI Customisation
 
 All GUI menus found in the plugin are completely customisable. There are 2 types of GUI (1 for item info and 1 for stats) and each of them comes with a main page and several subpages. The settings for the GUI may be found inside their respective `info.yml` and `stats.yml` file contained inside the `menu` folder. Both files share a similar configuration structure and comments have been written above each setting to guide users (the approach for customising both GUI are the same). You will find the following settings for customizing the main page:
