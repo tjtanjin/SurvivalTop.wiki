@@ -48,7 +48,7 @@ group-type: FactionsUuid
 
 By default, `enable-group` is set to false and `group-type` is completely ignored. However, if `enable-group` is set to true, then a valid `group-type` needs to be set as well. Otherwise, the group option will **refuse to work**. Recall that if `enable-group` is set to true, then entity throughout the whole plugin would refer to a group.
 
-The list of supported valid group types as of **version 2.3.0** are as listed below:
+The list of supported valid group types as of **version 3.2.0** are as listed below:
 - [FactionsUuid](https://www.spigotmc.org/resources/factionsuuid.1035/)  
 - [KingdomsX](https://www.spigotmc.org/resources/kingdomsx.77670/)  
 - [mcMMOParty](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/)  
@@ -84,7 +84,7 @@ container-type:
 
 By default, `include-land`, `include-spawners` and `include-containers` are set to false and the values of `land-type` and `container-type` are ignored. To use this section, the `include-land` option must be set to true and a valid `land-type` must be set as well. Otherwise, no matter what the other fields are configured to be, all land options will **refuse to work**.
 
-The list of supported valid land types as of **version 2.3.0** are as listed below:
+The list of supported valid land types as of **version 3.2.0** are as listed below:
 - [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/)
 - [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-19.11480/)
 - [UltimateClaims](https://github.com/songoda/UltimateClaims)
@@ -95,6 +95,7 @@ The list of supported valid land types as of **version 2.3.0** are as listed bel
 - [RedProtect](https://www.spigotmc.org/resources/redprotect-anti-grief-server-protection-region-management-1-7-1-18.15841/)
 - [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/)
 - [SaberFactions](https://www.spigotmc.org/resources/saberfactions-1-8-1-19-x-discord-saber-pw-the-complete-factions-solution.69771/)
+- [PlotSquared](https://www.spigotmc.org/resources/plotsquared-v7.77506/)
 
 The two options `max-land-height` and `min-hand-height` defaults to the heights used by your land claim plugin and minecraft version. It is recommended to keep this at default unless you have many large claims and are looking to improve update/calculation times. What this option does is that it overrides the default heights of your plugin and minecraft version and only considers blocks within your specified height in calculating wealth. For example, to only include blocks within Y-level 0 to 100, you would set `max-land-height` to **100** and `min-land-height` to **0**.
 
