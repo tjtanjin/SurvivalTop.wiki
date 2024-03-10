@@ -166,6 +166,8 @@ commands-on-start:
   - broadcast &aSurvivalTop leaderboard update has started!
 commands-on-end:
   - broadcast &aSurvivalTop leaderboard update has been completed!
+leaderboard-blacklist:
+  - FruznFever
 ```
 By default, the `update-interval` is 3600 seconds which means the leaderboard updates every 1 hour. The `update-on-start` option also defaults to false which means the leaderboard will not perform an initial update on server start. 
 
@@ -179,7 +181,7 @@ The `total-leaderboard-positions` allows you to control how many players should 
 
 There is also an option `use-interactive-leaderboard` that provides a breakdown of an entity's stats when players hover over them on the leaderboard. If `use-gui-stats` is set to true, players can even click entities on the leaderboard to open their GUI stats! This is disabled by default but enabling it would be a good quality of improvement for your players!
 
-Finally, you may also use `commands-on-start` and `commands-on-end` to specify commands to run before and after a leaderboard update. In particular, `commands-on-end` provides 2 types of placeholders for you to access the entities on the leaderboard (maybe to reward them). The 2 types of placeholders are as such:
+For taking actions during a leaderboard update, you may use `commands-on-start` and `commands-on-end` to specify commands to run before and after an update. In particular, `commands-on-end` provides 2 types of placeholders for you to access the entities on the leaderboard (maybe to reward them). The 2 types of placeholders are as such:
 - %player-{number}%
 - %group-{number}%
 
@@ -188,7 +190,9 @@ Replace {number} above with the position of the entity on the leaderboard. For e
 - eco give %player-1% 1000
 ```
 
-Note that if you have groups enabled, %player-1% will refer to all players belonging to the group that is first in position. In addition, you will also have access to the `%group-{number}%` placeholder which gives you the name of the group. 
+Note that if you have groups enabled, %player-1% will refer to all players belonging to the group that is first in position. In addition, you will also have access to the `%group-{number}%` placeholder which gives you the name of the group.
+
+Finally, the `leaderboard-blacklist` option allows you to specify players/groups to be exempted from showing up on the leaderboard. This may be useful if for example you wish to exclude administrators from the leaderboard. Note that if `enable-group` is false, then the names in the blacklist refer to player names. Otherwise if `enable-group` is true, then the names in the blacklist refers to group names.
 
 # Storage Configurations
 
