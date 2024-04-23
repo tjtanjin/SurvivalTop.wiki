@@ -96,6 +96,7 @@ The list of supported valid land types as of **version 3.2.0** are as listed bel
 - [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/)
 - [SaberFactions](https://www.spigotmc.org/resources/saberfactions-1-8-1-19-x-discord-saber-pw-the-complete-factions-solution.69771/)
 - [PlotSquared](https://www.spigotmc.org/resources/plotsquared-v7.77506/)
+- [Lands](https://www.spigotmc.org/resources/lands-%E2%AD%95-land-claim-plugin-%E2%9C%85-grief-prevention-protection-gui-management-nations-wars-1-20-support.53313/)
 
 The two options `max-land-height` and `min-hand-height` defaults to the heights used by your land claim plugin and minecraft version. It is recommended to keep this at default unless you have many large claims and are looking to improve update/calculation times. What this option does is that it overrides the default heights of your plugin and minecraft version and only considers blocks within your specified height in calculating wealth. For example, to only include blocks within Y-level 0 to 100, you would set `max-land-height` to **100** and `min-land-height` to **0**.
 
